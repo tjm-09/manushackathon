@@ -2,33 +2,33 @@
   "id": "sc-ch1-market-suzu",
   "type": "scene",
   "chapterId": "ch1",
-  "title": "Suzu and the Lanterns",
-  "summary": "Suzu has never seen so much light, and asks who it belongs to.",
+  "title": "Suzu and the Dead Lamps",
+  "summary": "Suzu finds a survey lamp with its light burned out, and asks what happened here.",
   "status": "scripted",
   "cues": [
     {
       "id": "sc-ch1-market-suzu-cue-01",
       "kind": "narration",
-      "text": "Suzu sits on the crate with her face tipped up, turning slowly, as if the lanterns were stars she could reach."
+      "text": "Suzu sits on a crate with a dead survey lamp in her lap, turning it over and over. The mournstone inside is grey, and cold."
     },
     {
       "id": "sc-ch1-market-suzu-cue-02",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Do the Illumine have this much light? All the time? Even when they sleep?",
+      "text": "It's empty. Someone carried this all the way down here and then it just... stopped.",
       "azimuth": 0,
       "distance": 1
     },
     {
       "id": "sc-ch1-market-suzu-cue-03",
       "kind": "narration",
-      "text": "You think of the towers above, burning mournstone all night so no Illumine ever has to see a shadow."
+      "text": "The camp is full of things like that. Boots without owners. A ledger open to a page nobody finished. A survey coat still hanging on its nail."
     },
     {
       "id": "sc-ch1-market-suzu-cue-04",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Then why do we live in the dark? We're the ones who dig it up.",
+      "text": "Were they running from something? Or were they looking for something and didn't find it?",
       "azimuth": 0,
       "distance": 1
     }
@@ -36,33 +36,33 @@
   "choices": [
     {
       "id": "sc-ch1-market-suzu-q1",
-      "label": "Tell her the light is stolen",
+      "label": "Tell her the truth: the Court sealed the camp in",
       "keywords": [
-        "stolen",
-        "light",
+        "sealed",
+        "court",
         "truth",
-        "theirs"
+        "miners"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You tell her the truth: every lamp down here was stolen from the carts above.",
+      "transitionText": "You tell her about the lower shafts, and the sixty-one who never came up. She is quiet for a long time.",
       "setsFlags": [
         "suzu_trusts_you"
       ]
     },
     {
       "id": "sc-ch1-market-suzu-q2",
-      "label": "Let her enjoy it for a while",
+      "label": "Tell her they left in a hurry",
       "keywords": [
-        "enjoy",
-        "let",
-        "quiet",
-        "wonder"
+        "left",
+        "hurry",
+        "fine",
+        "story"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You let her look. Some things are worth looking at before you explain them."
+      "transitionText": "You tell her they packed up and walked out, and she almost believes you."
     }
   ],
-  "atmosphere": "lantern light, a child's wonder, a hard answer",
+  "atmosphere": "dead lamps, a child's questions, forty years of dust",
   "kind": "scene",
   "characters": [
     "chr-suzu"

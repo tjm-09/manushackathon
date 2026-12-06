@@ -2,24 +2,24 @@
   "id": "sc-ch1-collapse-tunnel-listen",
   "type": "scene",
   "chapterId": "ch1",
-  "title": "Voices in the Dark",
-  "summary": "The smugglers ahead talk about the Pale Heart.",
+  "title": "A Voice in the Dark",
+  "summary": "One voice drifts down the tunnel, saying an old miner's prayer.",
   "status": "scripted",
   "cues": [
     {
       "id": "sc-ch1-collapse-tunnel-listen-cue-01",
       "kind": "narration",
-      "text": "Two voices drift down the tunnel, loose with drink."
+      "text": "A voice drifts down the tunnel. One voice, thin and tired, talking to someone who isn't there."
     },
     {
       "id": "sc-ch1-collapse-tunnel-listen-cue-02",
       "kind": "narration",
-      "text": "\"Pell's got a new lamp. Real mournstone. He says it came from the Pale Heart itself.\""
+      "text": "\"Pale Heart, keep the air sweet,\" it says. \"Pale Heart, keep the stone quiet.\""
     },
     {
       "id": "sc-ch1-collapse-tunnel-listen-cue-03",
       "kind": "narration",
-      "text": "\"There's no such thing as the Pale Heart. It's a story the old miners told to keep us digging.\""
+      "text": "\"Pale Heart, don't let the dark get my lamp.\""
     },
     {
       "id": "sc-ch1-collapse-tunnel-listen-cue-04",
@@ -32,7 +32,7 @@
       "id": "sc-ch1-collapse-tunnel-listen-cue-05",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "[whispers] The Pale Heart. Father used to say that word when he thought we were asleep.",
+      "text": "[whispers] That's the prayer. Father used to say that when he thought we were asleep.",
       "azimuth": -10,
       "distance": 1
     }
@@ -40,15 +40,15 @@
   "choices": [
     {
       "id": "sc-ch1-collapse-tunnel-listen-q1",
-      "label": "Walk into the market",
+      "label": "Walk toward the voice",
       "keywords": [
-        "market",
+        "voice",
         "walk",
         "light",
         "go"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You step out of the tunnel and into the lantern light."
+      "transitionText": "You take Suzu's hand and follow the prayer."
     },
     {
       "id": "sc-ch1-collapse-tunnel-listen-q2",
@@ -63,7 +63,7 @@
       "transitionText": "You crouch beside her and ask, very quietly."
     }
   ],
-  "atmosphere": "lantern hiss, whispered trade",
+  "atmosphere": "one voice, a prayer, dust",
   "kind": "scene",
   "characters": [
     "chr-suzu"

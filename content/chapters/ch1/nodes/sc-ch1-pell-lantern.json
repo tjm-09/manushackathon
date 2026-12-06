@@ -10,14 +10,14 @@
       "id": "sc-ch1-pell-lantern-cue-01",
       "kind": "dialogue",
       "characterId": "chr-pell",
-      "text": "That one's the Lantern of the Deep. Mournstone core, old miner's iron. It doesn't burn oil — it burns the stone, slow. Won't go out for a year.",
+      "text": "That's the Lantern of the Deep. Mournstone core, old miner's iron. It doesn't burn oil — it burns the stone, slow. Won't go out for a year.",
       "azimuth": 0,
       "distance": 2
     },
     {
       "id": "sc-ch1-pell-lantern-cue-02",
       "kind": "narration",
-      "text": "He unhooks it and puts it in your hands. It is cold, and it hums, very faintly, like a held note."
+      "text": "He lifts it and puts it in your hands. The light is cold, and it hums, very faintly, like a held note."
     },
     {
       "id": "sc-ch1-pell-lantern-cue-03",
@@ -26,35 +26,43 @@
       "text": "It also wakes things that sleep in the dark. So use it politely.",
       "azimuth": 0,
       "distance": 2
+    },
+    {
+      "id": "sc-ch1-pell-lantern-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "I'll make do with a candle stub and a bad leg. Take it before I change my mind.",
+      "azimuth": 0,
+      "distance": 2
     }
   ],
   "choices": [
     {
       "id": "sc-ch1-pell-lantern-q1",
-      "label": "Take it",
+      "label": "Trade him for it",
       "keywords": [
         "take",
         "lantern",
-        "buy",
+        "trade",
         "keep"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You pay him in brass and stories, and the lantern is yours.",
+      "transitionText": "You trade him brass and a story, and the lantern is yours.",
       "setsFlags": [
         "pell_lamp"
       ]
     },
     {
       "id": "sc-ch1-pell-lantern-q2",
-      "label": "Put it back",
+      "label": "Hand it back",
       "keywords": [
         "back",
-        "put",
+        "hand",
         "no",
         "leave"
       ],
       "to": "sc-ch1-market-pell",
-      "transitionText": "You hang it back on its hook and step away."
+      "transitionText": "You put it back beside his pack and step away."
     }
   ],
   "atmosphere": "cold white light, a hum in the iron",

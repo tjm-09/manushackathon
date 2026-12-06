@@ -59,7 +59,7 @@
         "leave"
       ],
       "to": "sc-ch1-works",
-      "transitionText": "You take the token and point him back toward the market.",
+      "transitionText": "You take the token and point him back toward the survey camp.",
       "setsFlags": [
         "toma_cast_out"
       ]

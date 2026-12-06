@@ -22,7 +22,7 @@ Cairn is one city and two countries. A cliff of grey stone rises out of the sea;
 |---|---|---|---|
 | **The Crown** | The Illumine | White towers, glass roofs, gardens fed by pumped water, lamps that never go out | Rain on stone, cut flowers, clean linen |
 | **The High Terraces** | Illumine clerks, wardens, merchants | Checkpoints, watchposts, the Mining Court, the tram lines | Coal smoke, perfume, paper |
-| **The Undercroft** | The Umber | Tight streets of grey brick, shared pumps, drying lines, the Lantern Market | Wet wool, fried onion, dust |
+| **The Undercroft** | The Umber | Tight streets of grey brick, shared pumps, drying lines, the pithead | Wet wool, fried onion, dust |
 | **The Hollowdeep** | Miners, and things that used to be miners | Timbered shafts, iron ladders, flooded stairs, the deep | Cold stone, rust, mournstone's dry static |
 
 The sea is below everything, and it is always heard. Old miners say the Hollowdeep goes down further than the sea does, and that the sea is afraid of it.
@@ -66,7 +66,7 @@ It is also poison. Cutting it releases a fine dust that the miners call "the gre
 | Location | What it is | What happens there |
 |---|---|---|
 | **The Collapse** | A timbered junction crushed by a fall; the way up is sealed | Kuro and Suzu are trapped; first riddle; the way down opens |
-| **The Lantern Market** | A smuggler's bazaar on a ledge inside the mine, lit by stolen lamps | Pell sells the Lantern of the Deep, a rope and a survey map; Toma joins |
+| **The Old Survey Camp** | A Mining Court survey station on a ledge, sealed forty years ago and never opened; one lantern burns there | Pell, a lone scavenger trapped by the same blast, trades from his pack; Toma, a miner cut off from his shift, joins |
 | **The Whispering Gallery** | A cavern where every sound returns changed; home of the Mourner | Echo-knock puzzle, the voice riddle, the Mourner, Cael's rockfall |
 | **The Drowned Stair** | A flooded spiral of iron steps, loud with dripping | The drip-step puzzle; Suzu's bell is heard; Suzu is found |
 | **The Old Works** | A dead pumping station and furnace with one working lift | Furnace valve, lift riddle, Toma's plan, the lift down |
@@ -86,15 +86,15 @@ Nine years old. Quick, brave, talks too much when she is frightened, and wears t
 
 ### Toma — the borrowed knife
 
-Seventeen, charming, a guide who knows the old workings and smiles at everyone. He helps Kuro because it costs nothing and might pay. His sister died in a collapse the Illumine refused to dig out; since then he has decided that grief is a lesson — trust no one, take what you can, leave Cairn before it takes you. He carries a buyer's token from the High Terraces and a packed bag. He is not a villain. He is what Kuro could become if he stopped believing in anything.
+Seventeen, charming, a miner who knows the old workings and smiles at everyone. He was cut off from his shift by the blast and has been feeling his way around the fall for three days. He helps Kuro because it costs nothing and might pay. His sister died in a collapse the Illumine refused to dig out; since then he has decided that grief is a lesson — trust no one, take what you can, leave Cairn before it takes you. He carries a buyer's token from the High Terraces and a packed bag. He is not a villain. He is what Kuro could become if he stopped believing in anything.
 
 ### Cael Vane — the rival miner
 
 A young Illumine of the Mining Court, sent down to survey the closed shafts and confirm they are "worked out". He is polished, precise and entirely sincere in his belief that the vein belongs to the Court and the Umber belong to the mine. He speaks in elaborate court constructions. He knows the Pale Heart is real and that the Court has known for forty years. If he reports, the lower shafts will be sealed permanently — with everyone in them. Kuro can kill him, bind him, or let him go.
 
-### Pell — the smuggler
+### Pell — the scavenger
 
-A thin, scarred man with a wheezing laugh and a cart full of things people need in the dark. He sells three things that matter: the Lantern of the Deep (a mournstone lamp that can wake the Heart), a coil of good rope, and a survey map of the old workings. He trades in brass and stories, gives advice that is usually true, and never asks where his customers come from. He has survived three collapses and two inspections, and intends to survive more.
+A thin, scarred man with a wheezing laugh and a pack full of things people need in the dark. He broke into the sealed survey camp through an old ventilation shaft to strip it for brass, and the same blast that trapped Kuro brought down his way out. He is alone down here, and he is not happy about company. He trades three things that matter: the Lantern of the Deep (a mournstone lamp that can wake the Heart), a coil of good rope, and a survey map of the old workings — because he needs to travel light, and because a man with a broken leg needs friends more than he needs a lamp. He trades in brass and stories, gives advice that is usually true, and never asks where a person comes from. He has survived three collapses and two inspections, and intends to survive more.
 
 ### The Mourner — the creature
 
@@ -124,7 +124,7 @@ Every character relationship is tracked by a flag, and flags gate the endings.
 | Flag | Set by | Effect |
 |---|---|---|
 | `suzu_trusts_you` | Comforting Suzu in the Gallery, promising her in the Stair | Required for the good and secret endings |
-| `toma_trusted` / `wary_of_toma` | The market and the Old Works | Whether Toma is forgiven or cast out |
+| `toma_trusted` / `wary_of_toma` | The survey camp and the Old Works | Whether Toma is forgiven or cast out |
 | `toma_forgiven` | Forgiving Toma at the Works | Unlocks the betrayal branch at the vein |
 | `knows_toma_plan` | Confronting or overhearing Toma | Extra dialogue at the vein |
 | `pell_lamp` / `pell_rope` / `pell_map` | Buying from Pell | Rope and lamp gate the good and secret endings |
@@ -143,7 +143,7 @@ The chapter has five endings. Two are the ultimatum; three are the good, bad and
 |---|---|---|---|
 | **The Bell and the Dark** (ultimatum: save her) | `sc-ch1-ending-save-sister` | Always available | Kuro lifts the slab. Suzu lives. The cracked ceiling spills pale light into the night sky, the Illumine see it, seize the mine and work the vein with Umber hands under Illumine guns. Nothing changes for the Umber; everything changes for Kuro, who keeps his sister. |
 | **The Weight of Stone** (ultimatum: sacrifice her) | `sc-ch1-ending-sacrifice` | Always available | Kuro strikes the pillar and takes the mournstone. Suzu dies in the dark. The stone buys the Umber a revolution, and Kuro carries her bell for the rest of his life. |
-| **The Long Way Up** (good) | `sc-ch1-ending-good` | `pell_rope` + `suzu_trusts_you` | Kuro ropes Suzu out alive and gives one shard to Pell, who smuggles it through the Undercroft. Within two years the first Umber lamp is lit with Umber stone. Slow, real hope. |
+| **The Long Way Up** (good) | `sc-ch1-ending-good` | `pell_rope` + `suzu_trusts_you` | Kuro ropes Suzu out alive and gives one shard to Pell, who carries it up through the Undercroft. Within two years the first Umber lamp is lit with Umber stone. Slow, real hope. |
 | **The Borrowed Knife** (bad) | `sc-ch1-ending-bad` | Forgive Toma and let him take the first shard | Toma pockets the stone and brings the roof down to cover his escape. Suzu dies; Kuro wakes with her bent bell. Toma buys passage out of Cairn with the money. |
 | **When the Lights Went Out** (secret) | `sc-ch1-ending-secret` | `mourner_ally` + `pell_lamp` + `cael_alive` + `suzu_trusts_you` | The Mourner lifts the slab. Kuro strikes the Lantern of the Deep against the vein and the Pale Heart wakes. Every mournstone light in Cairn goes out at once. The Illumine scream in their dark towers; the Umber, who have always lived in the dark, inherit the night. |
 
@@ -166,6 +166,7 @@ Audio-first rules: every scene must work with the screen off. Narration carries 
 | **The High Terraces** | The checkpointed middle tiers |
 | **The Undercroft** | The Umber's district at the cliff's root |
 | **The Hollowdeep** | The mine beneath Cairn |
+| **The Old Survey Camp** | A Mining Court station in the Hollowdeep, sealed after the collapse forty years ago |
 | **The Pale Heart** | The mother-vein at the bottom of the mine |
 | **Mournstone** | Black crystal with pale veins; cold light; poisonous dust |
 | **The grey cough** | Mournstone-lung; slow, incurable, fatal |

@@ -55,7 +55,7 @@
       "objectives": [
         {
           "id": "ob-ch1-toma-1",
-          "text": "Meet Toma in the Lantern Market",
+          "text": "Meet Toma in the old survey camp",
           "order": 1,
           "completedBy": "sc-ch1-toma-meet"
         },

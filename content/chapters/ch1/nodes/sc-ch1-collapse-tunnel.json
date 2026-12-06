@@ -21,31 +21,31 @@
     {
       "id": "sc-ch1-collapse-tunnel-cue-03",
       "kind": "narration",
-      "text": "Far ahead, a glow that should not exist down here: lantern light, orange and steady, where no Illumine lamp would burn."
+      "text": "Far ahead, a light that should not exist down here: one small lantern glow, steady, where no Illumine lamp would burn."
     },
     {
       "id": "sc-ch1-collapse-tunnel-cue-04",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Kuro. Someone's down here. Real people. I can hear a laugh.",
+      "text": "Kuro. Someone's down here. A real person. I heard a cough.",
       "azimuth": 0,
       "distance": 8
     },
     {
       "id": "sc-ch1-collapse-tunnel-cue-05",
       "kind": "narration",
-      "text": "The tunnel widens ahead, and with it the sound of voices, rail creaks and a wheezing laugh."
+      "text": "The tunnel widens ahead, and with it the sound of water and old rails creaking — and then silence."
     }
   ],
   "choices": [
     {
       "id": "sc-ch1-collapse-tunnel-q1",
-      "label": "Step into the Lantern Market",
+      "label": "Step toward the light",
       "keywords": [
-        "market",
-        "lantern",
+        "light",
         "step",
-        "light"
+        "camp",
+        "toward"
       ],
       "to": "sc-ch1-market",
       "transitionText": "You take Suzu's hand and walk toward the light."
@@ -60,7 +60,7 @@
         "quiet"
       ],
       "to": "sc-ch1-collapse-tunnel-listen",
-      "transitionText": "You crouch in the dark and listen to the people ahead."
+      "transitionText": "You crouch in the dark and listen."
     }
   ],
   "atmosphere": "old rails, a distant lantern glow",

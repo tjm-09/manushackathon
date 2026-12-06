@@ -2,14 +2,14 @@
   "id": "sc-ch1-market",
   "type": "scene",
   "chapterId": "ch1",
-  "title": "The Lantern Market",
-  "summary": "Free-roam hub. Pell's camp in the old rail station, where smugglers trade in light.",
+  "title": "The Old Survey Camp",
+  "summary": "Free-roam hub. A Mining Court survey station, abandoned mid-shift forty years ago.",
   "status": "scripted",
   "cues": [
     {
       "id": "sc-ch1-market-cue-01",
       "kind": "narration",
-      "text": "The old rail station has been turned into a camp. Lanterns hang from the roof beams, each one a shard of mournstone in an iron cage, hissing softly."
+      "text": "The haulage line ends at an old Mining Court survey station: a stone platform, collapsed canvas tents, crates split open by forty years of damp."
     },
     {
       "id": "sc-ch1-market-cue-02",
@@ -21,58 +21,65 @@
     {
       "id": "sc-ch1-market-cue-03",
       "kind": "narration",
-      "text": "People move between the rails: smugglers, deserters, a woman selling something in bottles. Nobody asks your name."
+      "text": "The station lamps are all dead. One lantern burns low behind a stack of crates — and from that direction, a cough."
     },
     {
       "id": "sc-ch1-market-cue-04",
-      "kind": "narration",
-      "text": "A wheezing laugh rolls out from behind a cart stacked with rope, lamps and old maps."
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": -20,
+      "distance": 2
     },
     {
       "id": "sc-ch1-market-cue-05",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Kuro, it's so bright. I didn't know the dark could be this bright.",
+      "text": "[whispers] Kuro. Someone's here. Someone's actually here.",
       "azimuth": -10,
       "distance": 1
+    },
+    {
+      "id": "sc-ch1-market-cue-06",
+      "kind": "narration",
+      "text": "You close your hand around her bell before it can ring."
     }
   ],
   "choices": [
     {
       "id": "sc-ch1-market-q1",
-      "label": "Browse Pell's wares",
+      "label": "Follow the cough",
       "keywords": [
-        "pell",
-        "wares",
-        "browse",
-        "cart"
+        "cough",
+        "follow",
+        "sound",
+        "crates"
       ],
       "to": "sc-ch1-market-pell",
-      "transitionText": "You follow the laugh to the cart."
+      "transitionText": "You move toward the crates, one hand on Suzu's shoulder."
     },
     {
       "id": "sc-ch1-market-q2",
-      "label": "Talk to the stranger by the rails",
+      "label": "Check the figure by the map table",
       "keywords": [
-        "stranger",
-        "rails",
-        "talk",
-        "boy"
+        "figure",
+        "map",
+        "table",
+        "check"
       ],
       "to": "sc-ch1-toma-meet",
-      "transitionText": "You nod to the young man leaning against the rail."
+      "transitionText": "You catch movement by the old map table and go still."
     },
     {
       "id": "sc-ch1-market-q3",
-      "label": "Rest by the lantern with Suzu",
+      "label": "Rest on a crate with Suzu",
       "keywords": [
         "rest",
-        "lantern",
+        "crate",
         "suzu",
         "sit"
       ],
       "to": "sc-ch1-market-suzu",
-      "transitionText": "You find a crate away from the crowd and sit down with her."
+      "transitionText": "You find a crate out of the draft and sit down with her."
     },
     {
       "id": "sc-ch1-market-q4",
@@ -84,9 +91,9 @@
         "on"
       ],
       "to": "sc-ch1-gallery",
-      "transitionText": "You leave the lantern light behind and walk into the echo."
+      "transitionText": "You leave the camp behind and walk into the echo."
     }
   ],
-  "atmosphere": "lantern hiss, rail creaks, contraband",
+  "atmosphere": "dust, dead lamps, forty years of silence",
   "kind": "hub"
 }

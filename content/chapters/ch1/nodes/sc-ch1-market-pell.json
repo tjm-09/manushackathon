@@ -2,33 +2,33 @@
   "id": "sc-ch1-market-pell",
   "type": "scene",
   "chapterId": "ch1",
-  "title": "Pell's Cart",
-  "summary": "A rasping smuggler with a wheezing laugh and everything a person might need.",
+  "title": "The Man Behind the Crates",
+  "summary": "A lone scavenger, trapped by the same blast, with a pack of useful things.",
   "status": "scripted",
   "cues": [
     {
       "id": "sc-ch1-market-pell-cue-01",
       "kind": "narration",
-      "text": "Pell is a thin man with a scar that pulls his smile sideways. When he laughs, his chest whistles like a kettle."
+      "text": "The cough belongs to a thin man with a scar that pulls his smile sideways. He is sitting against the crates with one leg bound in a strip of tent canvas, and a low iron lantern burning beside him."
     },
     {
       "id": "sc-ch1-market-pell-cue-02",
       "kind": "dialogue",
       "characterId": "chr-pell",
-      "text": "Well now. A boy with a rebel face and a girl with a bell. You two look like the mountain chewed you up and spat you out.",
+      "text": "Well now. A boy with a rebel face and a girl with a bell. I thought I was the last fool alive down here.",
       "azimuth": 0,
       "distance": 2
     },
     {
       "id": "sc-ch1-market-pell-cue-03",
       "kind": "narration",
-      "text": "He pats the cart. Rope, lamps, maps, a jar of something that moves."
+      "text": "A pack lies open at his feet: a coil of rope, the lantern, a cracked leather map tube. Everything he owns, laid out where he can reach it."
     },
     {
       "id": "sc-ch1-market-pell-cue-04",
       "kind": "dialogue",
       "characterId": "chr-pell",
-      "text": "Everything down here is for sale. Brass or a good story. I'm not fussy which.",
+      "text": "Pell. Came in through the old ventilation shaft to strip this place. Then the mountain shut the door behind me. Same as you, I'd wager.",
       "azimuth": 0,
       "distance": 2
     }
@@ -36,15 +36,15 @@
   "choices": [
     {
       "id": "sc-ch1-market-pell-q1",
-      "label": "Ask about the Lantern of the Deep",
+      "label": "Ask about the iron lantern",
       "keywords": [
         "lantern",
-        "deep",
+        "iron",
         "lamp",
         "glass"
       ],
       "to": "sc-ch1-pell-lantern",
-      "transitionText": "You point at the iron lantern hanging from the cart's hook."
+      "transitionText": "You crouch beside the lantern and look at the pale stone inside it."
     },
     {
       "id": "sc-ch1-market-pell-q2",
@@ -56,7 +56,7 @@
         "knot"
       ],
       "to": "sc-ch1-pell-rope",
-      "transitionText": "You run your hand over the coil of rope."
+      "transitionText": "You nod at the coil of rope."
     },
     {
       "id": "sc-ch1-market-pell-q3",
@@ -68,7 +68,7 @@
         "paper"
       ],
       "to": "sc-ch1-pell-map",
-      "transitionText": "You tap the cracked leather tube beside the lamps."
+      "transitionText": "You tap the cracked leather tube beside his knee."
     },
     {
       "id": "sc-ch1-market-pell-q4",
@@ -80,10 +80,10 @@
         "rumor"
       ],
       "to": "sc-ch1-pell-talk",
-      "transitionText": "You lean in and ask the question the tunnel voices were arguing about."
+      "transitionText": "You ask the question the prayer in the tunnel was really about."
     }
   ],
-  "atmosphere": "brass, rope, lamp oil and lies",
+  "atmosphere": "a bound leg, a low lantern, dust on everything",
   "kind": "scene",
   "characters": [
     "chr-pell"

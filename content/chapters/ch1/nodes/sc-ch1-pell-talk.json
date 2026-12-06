@@ -59,10 +59,10 @@
         "leave"
       ],
       "to": "sc-ch1-market-pell",
-      "transitionText": "You nod and step away from the cart."
+      "transitionText": "You nod and step away from the pack."
     }
   ],
-  "atmosphere": "lantern hiss, a storyteller's rasp",
+  "atmosphere": "a low voice, lantern light, old fear",
   "kind": "scene",
   "characters": [
     "chr-pell"

@@ -17,7 +17,7 @@
     {
       "id": "sc-ch1-pell-rope-cue-02",
       "kind": "narration",
-      "text": "He drops it into your arms. It smells of tar and old ships."
+      "text": "He pulls it from the pack and drops it into your arms. It smells of tar and old ships."
     },
     {
       "id": "sc-ch1-pell-rope-cue-03",
@@ -31,33 +31,33 @@
   "choices": [
     {
       "id": "sc-ch1-pell-rope-q1",
-      "label": "Take it",
+      "label": "Trade him for it",
       "keywords": [
         "take",
         "rope",
-        "buy",
+        "trade",
         "coil"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You sling the coil over your shoulder and pay the man.",
+      "transitionText": "You sling the coil over your shoulder and pay the man in brass.",
       "setsFlags": [
         "pell_rope"
       ]
     },
     {
       "id": "sc-ch1-pell-rope-q2",
-      "label": "Put it back",
+      "label": "Hand it back",
       "keywords": [
         "back",
-        "put",
+        "hand",
         "no",
         "leave"
       ],
       "to": "sc-ch1-market-pell",
-      "transitionText": "You set the coil back on the cart."
+      "transitionText": "You set the coil down beside the pack."
     }
   ],
-  "atmosphere": "hemp, tar, a smuggler's wink",
+  "atmosphere": "hemp, tar, a scavenger's wink",
   "kind": "scene",
   "characters": [
     "chr-pell"

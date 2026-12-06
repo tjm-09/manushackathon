@@ -2,20 +2,20 @@
   "id": "sc-ch1-toma-meet",
   "type": "scene",
   "chapterId": "ch1",
-  "title": "The Stranger by the Rails",
-  "summary": "Toma introduces himself with a smile that fits too easily.",
+  "title": "The Boy by the Map Table",
+  "summary": "A young miner, separated from his shift, hiding in the survey camp.",
   "status": "scripted",
   "cues": [
     {
       "id": "sc-ch1-toma-meet-cue-01",
       "kind": "narration",
-      "text": "The young man by the rails is about your age, lean and quick-eyed, with a smile he puts on like a coat."
+      "text": "The figure by the old map table is about your age, lean and quick-eyed, with a smile he puts on like a coat. There is dust in his hair and a pickaxe by his boot."
     },
     {
       "id": "sc-ch1-toma-meet-cue-02",
       "kind": "dialogue",
       "characterId": "chr-toma",
-      "text": "You're the one who came through the Collapse. Half the market's betting you're a ghost. I said no — ghosts don't have sisters with bells.",
+      "text": "You're the one who came through the Collapse. I heard the rock go. I thought I was the only one the mountain missed.",
       "azimuth": 0,
       "distance": 2
     },
@@ -28,7 +28,7 @@
       "id": "sc-ch1-toma-meet-cue-04",
       "kind": "dialogue",
       "characterId": "chr-toma",
-      "text": "Toma. I've been down here three weeks. I know the ways the map doesn't show. And you two look like you need a guide.",
+      "text": "Toma. My shift's up in the third gallery. They sent me down the haulage line for a rope, and then the roof came in between me and the way home. Three days now. I know the ways the map doesn't show. And you two look like you need a guide.",
       "azimuth": 0,
       "distance": 2
     }
@@ -78,7 +78,7 @@
       "transitionText": "You ask the question that makes people show you who they are."
     }
   ],
-  "atmosphere": "easy charm, a guarded warmth",
+  "atmosphere": "a pickaxe by his boot, a smile too ready",
   "kind": "scene",
   "missionIds": [
     "ms-ch1-borrowed-knife"

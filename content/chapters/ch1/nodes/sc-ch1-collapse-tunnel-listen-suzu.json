@@ -31,15 +31,15 @@
   "choices": [
     {
       "id": "sc-ch1-collapse-tunnel-listen-suzu-q1",
-      "label": "Walk into the market",
+      "label": "Walk toward the voice",
       "keywords": [
-        "market",
+        "voice",
         "walk",
         "light",
         "go"
       ],
       "to": "sc-ch1-market",
-      "transitionText": "You take her hand and step into the lantern light."
+      "transitionText": "You take her hand and follow the prayer into the dark."
     },
     {
       "id": "sc-ch1-collapse-tunnel-listen-suzu-q2",

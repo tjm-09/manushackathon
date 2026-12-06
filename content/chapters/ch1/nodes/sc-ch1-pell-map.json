@@ -17,7 +17,7 @@
     {
       "id": "sc-ch1-pell-map-cue-02",
       "kind": "narration",
-      "text": "He taps a blank space at the bottom of the map, where the charcoal lines simply stop."
+      "text": "He slides the tube from the pack and taps a blank space at the bottom of the map, where the charcoal lines simply stop."
     },
     {
       "id": "sc-ch1-pell-map-cue-03",
@@ -31,11 +31,11 @@
   "choices": [
     {
       "id": "sc-ch1-pell-map-q1",
-      "label": "Take it",
+      "label": "Trade him for it",
       "keywords": [
         "take",
         "map",
-        "buy",
+        "trade",
         "survey"
       ],
       "to": "sc-ch1-market",
@@ -46,15 +46,15 @@
     },
     {
       "id": "sc-ch1-pell-map-q2",
-      "label": "Put it back",
+      "label": "Hand it back",
       "keywords": [
         "back",
-        "put",
+        "hand",
         "no",
         "leave"
       ],
       "to": "sc-ch1-market-pell",
-      "transitionText": "You slide the tube back into its rack."
+      "transitionText": "You slide the tube back beside his pack."
     }
   ],
   "atmosphere": "cracked leather, charcoal lines, a blank space",

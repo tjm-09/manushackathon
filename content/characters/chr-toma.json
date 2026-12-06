@@ -1,8 +1,8 @@
 {
   "id": "chr-toma",
   "name": "Toma",
-  "role": "Charming Umber guide; the borrowed knife",
-  "persona": "A charming, quick-witted seventeen-year-old who helps because it costs nothing and might pay. His sister died in a collapse the Illumine refused to dig out, and he has decided that grief is a lesson: trust no one, take what you can, and leave Cairn before it kills him too. He smiles easily and means about half of it.",
+  "role": "Umber miner separated from his shift; the borrowed knife",
+  "persona": "A charming, quick-witted seventeen-year-old miner who was cut off from his shift by the blast and is looking for a way around the fall. He helps because it costs nothing and might pay. His sister died in a collapse the Illumine refused to dig out, and he has decided that grief is a lesson: trust no one, take what you can, and leave Cairn before it kills him too. He smiles easily and means about half of it.",
   "voicePrompt": "A young man of seventeen, smooth and friendly, a performer's warmth over something guarded, Umber street accent",
   "talkable": true,
   "accentPrompt": "with a smooth Umber street accent",
