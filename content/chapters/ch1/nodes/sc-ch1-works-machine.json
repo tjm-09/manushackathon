@@ -1,0 +1,69 @@
+{
+  "id": "sc-ch1-works-machine",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Old Machinery",
+  "summary": "Pipes, valves and a pressure gauge that still works.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-machine-cue-01",
+      "kind": "narration",
+      "text": "The machinery is cold except for one pipe, which is warm. A pressure gauge ticks somewhere near your ear, still counting after all these years."
+    },
+    {
+      "id": "sc-ch1-works-machine-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-works-machine-cue-03",
+      "kind": "narration",
+      "text": "You find a brass fitting loose in the dust and a valve wheel that turns, stiff with rust."
+    },
+    {
+      "id": "sc-ch1-works-machine-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. If the furnace still breathes, does that mean someone's feeding it?",
+      "azimuth": -10,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-machine-q1",
+      "label": "Pocket the brass fitting",
+      "keywords": [
+        "brass",
+        "fitting",
+        "pocket",
+        "take"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You pocket the fitting. It may be worth something to Pell.",
+      "setsFlags": [
+        "found_brass"
+      ]
+    },
+    {
+      "id": "sc-ch1-works-machine-q2",
+      "label": "Turn the valve",
+      "keywords": [
+        "valve",
+        "turn",
+        "wheel",
+        "pressure"
+      ],
+      "to": "sc-ch1-works-machine-valve",
+      "transitionText": "You put both hands on the valve wheel and turn."
+    }
+  ],
+  "atmosphere": "rust, pressure, old iron",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

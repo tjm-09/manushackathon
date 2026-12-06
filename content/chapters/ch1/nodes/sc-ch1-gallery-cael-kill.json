@@ -1,0 +1,77 @@
+{
+  "id": "sc-ch1-gallery-cael-kill",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "A Heavy Thing",
+  "summary": "Kuro kills Cael Vane, and the mine takes the sound.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-cael-kill-cue-01",
+      "kind": "narration",
+      "text": "It takes one blow. Cael does not even cry out — the surprise is faster than the pain."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-kill-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-gallery-cael-kill-cue-03",
+      "kind": "narration",
+      "text": "The Gallery swallows the sound. The echo comes back much later, softer, as if it doesn't want to be involved."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-kill-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. Kuro, you're shaking. Give me your hand.",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-gallery-cael-kill-cue-05",
+      "kind": "narration",
+      "text": "She takes your hand, small and steady, and does not let go."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-cael-kill-q1",
+      "label": "Search his coat",
+      "keywords": [
+        "search",
+        "coat",
+        "pockets",
+        "loot"
+      ],
+      "to": "sc-ch1-gallery-cael-kill-loot",
+      "transitionText": "You kneel and go through his pockets, hands numb."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-kill-q2",
+      "label": "Leave him and go",
+      "keywords": [
+        "leave",
+        "him",
+        "go",
+        "away"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You leave him where he lies and walk away.",
+      "setsFlags": [
+        "cael_dead"
+      ]
+    }
+  ],
+  "atmosphere": "a dull blow, silence, a child's eyes",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-surveyor"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

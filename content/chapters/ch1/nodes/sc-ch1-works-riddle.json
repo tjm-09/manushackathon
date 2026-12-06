@@ -1,0 +1,75 @@
+{
+  "id": "sc-ch1-works-riddle",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Furnace Door",
+  "summary": "The furnace asks for the thing that feeds it.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-riddle-cue-01",
+      "kind": "narration",
+      "text": "The furnace door is iron, warm to the touch, with a grate at eye level. Behind it, something moves like a living thing."
+    },
+    {
+      "id": "sc-ch1-works-riddle-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-works-riddle-cue-03",
+      "kind": "narration",
+      "text": "As you put your hand on the grate, a voice crackles out of the fire — old, dry, amused."
+    },
+    {
+      "id": "sc-ch1-works-riddle-cue-04",
+      "kind": "narration",
+      "text": "\"Feed me and I grow,\" it says. \"Give me drink and I die. What am I?\""
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-riddle-q1",
+      "label": "Fire",
+      "keywords": [
+        "fire",
+        "flame",
+        "heat",
+        "burn"
+      ],
+      "to": "sc-ch1-works-lift",
+      "transitionText": "'Fire,' you say. The furnace laughs like splitting logs, and the lift cage shudders alive.",
+      "setsFlags": [
+        "passed_riddle3"
+      ]
+    },
+    {
+      "id": "sc-ch1-works-riddle-q2",
+      "label": "Water",
+      "keywords": [
+        "water",
+        "pool",
+        "wet",
+        "drink"
+      ],
+      "to": "sc-ch1-works-riddle-wrong",
+      "transitionText": "'Water,' you say. The fire dims, offended."
+    },
+    {
+      "id": "sc-ch1-works-riddle-q3",
+      "label": "Stone",
+      "keywords": [
+        "stone",
+        "rock",
+        "mine",
+        "iron"
+      ],
+      "to": "sc-ch1-works-riddle-wrong",
+      "transitionText": "'Stone,' you say. The fire crackles, unimpressed."
+    }
+  ],
+  "atmosphere": "iron heat, a riddle in the firelight",
+  "kind": "scene"
+}

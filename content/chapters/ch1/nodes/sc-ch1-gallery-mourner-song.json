@@ -1,0 +1,97 @@
+{
+  "id": "sc-ch1-gallery-mourner-song",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Singing to the Mourner",
+  "summary": "The lantern song calms the creature, and it remembers being human.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-01",
+      "kind": "narration",
+      "text": "You sing the lantern song, quiet as a breath. Suzu joins on the second line, her bell keeping time."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-03",
+      "kind": "narration",
+      "text": "The weeping stops. The tall shape stands very still, its head tilted, as if listening for a word it lost a long time ago."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "[quietly] …my mother sang that… before the stone…",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-05",
+      "kind": "narration",
+      "text": "It reaches out — long fingers, cold as cave water — and touches your face, very gently, the way the blind read a page."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-06",
+      "kind": "narration",
+      "text": "Its fingers find your eyes, and stop there, and something in its breathing changes."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-07",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "[quietly] …you too…",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-mourner-song-q1",
+      "label": "Reach out and touch it back",
+      "keywords": [
+        "touch",
+        "reach",
+        "hand",
+        "gentle"
+      ],
+      "to": "sc-ch1-gallery-mourner-ally",
+      "transitionText": "You lift your hand and rest it against its cold cheek.",
+      "setsFlags": [
+        "mourner_understood"
+      ]
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-q2",
+      "label": "Leave it be",
+      "keywords": [
+        "leave",
+        "be",
+        "back",
+        "away"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You step back and let it stand with its memory.",
+      "setsFlags": [
+        "mourner_understood"
+      ]
+    }
+  ],
+  "atmosphere": "a lullaby, wet breathing, a memory",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-weeping-thing"
+  ],
+  "completesObjectives": [
+    "ob-ch1-mourner-2"
+  ],
+  "characters": [
+    "chr-mourner",
+    "chr-suzu"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "sc-ch1-gallery-mourner-ally",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Mourner's Gift",
+  "summary": "The Mourner gives Kuro a pale feather and a promise.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-mourner-ally-cue-01",
+      "kind": "narration",
+      "text": "The Mourner bends down until its smooth face is level with yours. It smells of wet stone and something older."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-ally-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "[quietly] …when the mountain screams… ring the bell… I will come…",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-ally-cue-03",
+      "kind": "narration",
+      "text": "It presses something into your hand: a pale feather, cold and stiff, from no bird you know."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-ally-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "…the deep remembers you now…",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-mourner-ally-q1",
+      "label": "Return to the Gallery",
+      "keywords": [
+        "gallery",
+        "return",
+        "back",
+        "leave"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You close your fist around the feather and step back into the echo.",
+      "setsFlags": [
+        "mourner_ally"
+      ]
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-ally-q2",
+      "label": "Ask it about the Pale Heart",
+      "keywords": [
+        "heart",
+        "pale",
+        "ask",
+        "stone"
+      ],
+      "to": "sc-ch1-gallery-mourner-heart",
+      "transitionText": "You ask it about the light at the bottom of the world."
+    }
+  ],
+  "atmosphere": "a cold gift, a vow in the dark",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-weeping-thing"
+  ],
+  "completesObjectives": [
+    "ob-ch1-mourner-3"
+  ],
+  "characters": [
+    "chr-mourner"
+  ]
+}

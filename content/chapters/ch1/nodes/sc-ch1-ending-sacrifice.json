@@ -1,0 +1,55 @@
+{
+  "id": "sc-ch1-ending-sacrifice",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Ending: The Weight of Stone",
+  "summary": "Ultimatum ending. Suzu is lost; the mournstone is secured for the Umber.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-01",
+      "kind": "narration",
+      "text": "You strike the pillar. The vein splits open like a fruit, and the mournstone comes away in your hands, cold and bright."
+    },
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-03",
+      "kind": "narration",
+      "text": "Behind you, the ceiling comes down. Suzu's bell rings once in the dust — and then it doesn't."
+    },
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[very faint] …it's okay, Kuro… it's okay…",
+      "azimuth": -10,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-05",
+      "kind": "narration",
+      "text": "You carry the stone up through the dark, up through the survey camp, through the checkpoint, and the Umber look at it and then at your face, and nobody asks where your sister is."
+    },
+    {
+      "id": "sc-ch1-ending-sacrifice-cue-06",
+      "kind": "narration",
+      "text": "The revolution comes. It is built on the weight of the stone, and it is built on the weight of her bell, which you carry in your pocket for the rest of your life."
+    }
+  ],
+  "choices": [],
+  "atmosphere": "a bell in the dust, a revolution bought with a child",
+  "kind": "scene",
+  "isEnding": true,
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

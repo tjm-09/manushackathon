@@ -1,0 +1,81 @@
+{
+  "id": "sc-ch1-bridge-clean",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Far Side",
+  "summary": "Kuro jumps blind toward his sister's voice, and lands.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-bridge-clean-cue-01",
+      "kind": "narration",
+      "text": "You land hard on the far boards. Suzu's hands are on your face before you can breathe, checking you the way she checks a lamp for cracks."
+    },
+    {
+      "id": "sc-ch1-bridge-clean-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "You jumped. You actually jumped. I said three and you just — you didn't even hesitate.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-bridge-clean-cue-03",
+      "kind": "narration",
+      "text": "You tell her she counted well. She is quiet for a moment, and then she laughs, shaky and bright, and you hear her wipe her eyes on her sleeve."
+    },
+    {
+      "id": "sc-ch1-bridge-clean-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "I was so scared I forgot the numbers. I started again from one.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-bridge-clean-cue-05",
+      "kind": "narration",
+      "text": "You take her hand and walk on toward the echo. The bridge complains behind you, but it holds."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-bridge-clean-q1",
+      "label": "Go on toward the echo",
+      "keywords": [
+        "echo",
+        "gallery",
+        "on",
+        "go"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You walk toward the sound of the Gallery.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-bridge-clean-q2",
+      "label": "Sit with her until her hands stop shaking",
+      "keywords": [
+        "sit",
+        "hands",
+        "shaking",
+        "rest"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You sit on the far boards together until her breathing evens out.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    }
+  ],
+  "atmosphere": "a hard landing, her hands on your face, shaky laughter",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

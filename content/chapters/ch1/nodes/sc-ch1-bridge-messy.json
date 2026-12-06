@@ -1,0 +1,100 @@
+{
+  "id": "sc-ch1-bridge-messy",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Sump",
+  "summary": "The board gives, and Kuro falls into the water below.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-bridge-messy-cue-01",
+      "kind": "narration",
+      "text": "Your hand closes on her wrist, and then the board is gone and you are falling, your shoulder slamming into the edge, your fingers sliding off her sleeve."
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-03",
+      "kind": "narration",
+      "text": "The water takes you like a slap. It is shallow — knee-deep, cold as a cellar — and you come up coughing, the sump echoing all around you."
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[screaming] KURO! KURO!",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-05",
+      "kind": "narration",
+      "text": "You find the wall with your hands. It is slick and holds no purchase, and for a moment the dark is very wide."
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-06",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[crying] Your left! Your left, there's a ledge — no, your other left — reach up, reach up!",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-07",
+      "kind": "narration",
+      "text": "You follow her voice, and her hand closes around your wrist, and she hauls with all nine years of her weight. You come up over the edge on your stomach, and the two of you lie on the far boards, shaking."
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-08",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Don't you ever do that again. Don't you ever.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-bridge-messy-cue-09",
+      "kind": "narration",
+      "text": "You promise. Your knee is torn open and the sump water is in it, but you are both still here, and her bell is ringing with the shaking of her hand."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-bridge-messy-q1",
+      "label": "Get up and go on",
+      "keywords": [
+        "up",
+        "on",
+        "go",
+        "echo"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You get your feet under you and walk toward the echo, her hand locked in yours."
+    },
+    {
+      "id": "sc-ch1-bridge-messy-q2",
+      "label": "Sit together in the dark a moment",
+      "keywords": [
+        "sit",
+        "together",
+        "dark",
+        "breathe"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You sit on the wet boards until your hands stop shaking, and then you go on."
+    }
+  ],
+  "atmosphere": "a slap of water, a scream, a ledge found by sound",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

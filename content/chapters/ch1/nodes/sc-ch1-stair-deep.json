@@ -1,0 +1,72 @@
+{
+  "id": "sc-ch1-stair-deep",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Deep Pool",
+  "summary": "The last stretch of water before the Old Works.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-deep-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "There's a light across the water. Orange. Like a furnace, but old.",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-stair-deep-cue-02",
+      "kind": "narration",
+      "text": "You feel the heat of it on your face, faint as a memory."
+    },
+    {
+      "id": "sc-ch1-stair-deep-cue-03",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 7
+    },
+    {
+      "id": "sc-ch1-stair-deep-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "The Old Works. Father used to say they stopped using it when the lower shafts flooded. He said it still breathes.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-deep-q1",
+      "label": "Cross the deep pool",
+      "keywords": [
+        "cross",
+        "pool",
+        "water",
+        "deep"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You wade in, holding Suzu's hand, and the water climbs to your ribs."
+    },
+    {
+      "id": "sc-ch1-stair-deep-q2",
+      "label": "Rest a moment first",
+      "keywords": [
+        "rest",
+        "moment",
+        "first",
+        "sit"
+      ],
+      "to": "sc-ch1-stair-deep-rest",
+      "transitionText": "You sit on the last dry stone and breathe."
+    }
+  ],
+  "atmosphere": "black water, a distant furnace glow",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

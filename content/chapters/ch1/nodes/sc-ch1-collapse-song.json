@@ -1,0 +1,67 @@
+{
+  "id": "sc-ch1-collapse-song",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Lantern Song",
+  "summary": "Suzu asks for their mother's lullaby, and Kuro sings it in the dark.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-song-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Sing the lantern song. The one Mother sang when Father came home.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-song-cue-02",
+      "kind": "narration",
+      "text": "You sing it low, the way your mother did — about a lantern carried up a hill, and the person waiting at the top who never lets it go out."
+    },
+    {
+      "id": "sc-ch1-collapse-song-cue-03",
+      "kind": "narration",
+      "text": "Suzu hums the last line with you. Her bell keeps time, small and certain."
+    },
+    {
+      "id": "sc-ch1-collapse-song-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "When we get out, I'm going to sing it to Mother. You have to be there, or it doesn't count.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-song-q1",
+      "label": "Take her hand and go on",
+      "keywords": [
+        "hand",
+        "take",
+        "on",
+        "go"
+      ],
+      "to": "sc-ch1-collapse",
+      "transitionText": "You squeeze her fingers once and stand."
+    },
+    {
+      "id": "sc-ch1-collapse-song-q2",
+      "label": "Check the sealed entrance together",
+      "keywords": [
+        "entrance",
+        "sealed",
+        "together",
+        "check"
+      ],
+      "to": "sc-ch1-collapse-inspect",
+      "transitionText": "You pull her up and walk to the wall of broken rock."
+    }
+  ],
+  "atmosphere": "a lullaby, a bell, warmth in the soot",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "sc-ch1-gallery",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Whispering Gallery",
+  "summary": "Free-roam hub. A vast chamber where every sound comes back changed.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-cue-01",
+      "kind": "narration",
+      "text": "The Gallery is enormous. You know it by the echo: every step you take returns a moment later, softer, from somewhere it shouldn't."
+    },
+    {
+      "id": "sc-ch1-gallery-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-gallery-cue-03",
+      "kind": "narration",
+      "text": "Under the echoes, a wet sound — slow, regular, almost human. Someone is crying in the dark, and has been for a long time."
+    },
+    {
+      "id": "sc-ch1-gallery-cue-04",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": -30,
+      "distance": 8
+    },
+    {
+      "id": "sc-ch1-gallery-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. It's crying. Do you hear it? It sounds like Father did, at the end.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-q1",
+      "label": "Listen to the voices",
+      "keywords": [
+        "voices",
+        "listen",
+        "echo",
+        "hear"
+      ],
+      "to": "sc-ch1-gallery-voices",
+      "transitionText": "You go still and let the Gallery talk."
+    },
+    {
+      "id": "sc-ch1-gallery-q2",
+      "label": "Find the echo door",
+      "keywords": [
+        "door",
+        "find",
+        "knock",
+        "stone"
+      ],
+      "to": "sc-ch1-gallery-echo",
+      "transitionText": "You feel along the wall for the door the old miners marked."
+    },
+    {
+      "id": "sc-ch1-gallery-q3",
+      "label": "Follow the weeping",
+      "keywords": [
+        "weeping",
+        "follow",
+        "crying",
+        "sound"
+      ],
+      "to": "sc-ch1-gallery-mourner-meet",
+      "transitionText": "You follow the crying into the dark."
+    },
+    {
+      "id": "sc-ch1-gallery-q4",
+      "label": "Search the rockfall for survivors",
+      "keywords": [
+        "rockfall",
+        "survivors",
+        "search",
+        "rubble"
+      ],
+      "to": "sc-ch1-gallery-cael-meet",
+      "transitionText": "You follow the sound of a voice complaining under the stones."
+    }
+  ],
+  "atmosphere": "echoes, weeping, footsteps answering back",
+  "kind": "hub"
+}

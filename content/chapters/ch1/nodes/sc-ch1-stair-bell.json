@@ -1,0 +1,69 @@
+{
+  "id": "sc-ch1-stair-bell",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Behind the Wall",
+  "summary": "The bell leads to a crack in the rock — and Suzu's voice.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-bell-cue-01",
+      "kind": "narration",
+      "text": "The bell leads to a crack in the wall, barely wide enough for your shoulders. Warm air moves through it."
+    },
+    {
+      "id": "sc-ch1-stair-bell-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-stair-bell-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[faint] …Kuro? Kuro, I'm stuck. I'm stuck and it's dark and I can't find the bell—",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-stair-bell-cue-04",
+      "kind": "narration",
+      "text": "Her voice is close now, muffled by stone, and very young."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-bell-q1",
+      "label": "Squeeze through the crack",
+      "keywords": [
+        "squeeze",
+        "through",
+        "crack",
+        "reach"
+      ],
+      "to": "sc-ch1-suzu-found",
+      "transitionText": "You push yourself into the crack and reach."
+    },
+    {
+      "id": "sc-ch1-stair-bell-q2",
+      "label": "Call her name through the crack",
+      "keywords": [
+        "call",
+        "name",
+        "shout",
+        "answer"
+      ],
+      "to": "sc-ch1-suzu-found",
+      "transitionText": "You put your mouth to the gap and shout her name until she shouts back."
+    }
+  ],
+  "atmosphere": "a crack in the wall, a bell, relief",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

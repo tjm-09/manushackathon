@@ -1,0 +1,65 @@
+{
+  "id": "sc-ch1-collapse-tunnel-listen-suzu",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "What Father Said",
+  "summary": "Suzu remembers their father whispering about the Pale Heart.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-suzu-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "He said the Pale Heart is where the mountain keeps its light. He said if the Umber ever found it, we'd never be cold again.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-suzu-cue-02",
+      "kind": "narration",
+      "text": "She turns the bell on her wrist, thinking."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-suzu-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "He also said the Illumine would kill anyone who found it first. Then he laughed and said it was a story. But he said it like it wasn't.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-suzu-q1",
+      "label": "Walk toward the voice",
+      "keywords": [
+        "voice",
+        "walk",
+        "light",
+        "go"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You take her hand and follow the prayer into the dark."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-suzu-q2",
+      "label": "Tell her you'll find it",
+      "keywords": [
+        "find",
+        "promise",
+        "heart",
+        "will"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You tell her you'll find it together, and she believes you.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    }
+  ],
+  "atmosphere": "a child's memory, a father's voice",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

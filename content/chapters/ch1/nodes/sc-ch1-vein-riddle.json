@@ -1,0 +1,75 @@
+{
+  "id": "sc-ch1-vein-riddle",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Last Door",
+  "summary": "A door of pale stone asks the oldest riddle in the mine.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-vein-riddle-cue-01",
+      "kind": "narration",
+      "text": "The lift opens onto a landing of pale stone. A door stands in front of you, its surface smooth and cold, humming faintly from within."
+    },
+    {
+      "id": "sc-ch1-vein-riddle-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-vein-riddle-cue-03",
+      "kind": "narration",
+      "text": "As you touch it, a voice speaks out of the stone — not the furnace's crackle, but something older, tired, almost kind."
+    },
+    {
+      "id": "sc-ch1-vein-riddle-cue-04",
+      "kind": "narration",
+      "text": "\"I am heavier than the mountain,\" it says, \"and lighter than a breath. Children carry me without knowing. What am I?\""
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-vein-riddle-q1",
+      "label": "Grief",
+      "keywords": [
+        "grief",
+        "sorrow",
+        "loss",
+        "mourning"
+      ],
+      "to": "sc-ch1-vein",
+      "transitionText": "'Grief,' you say. The door opens like a held breath let go.",
+      "setsFlags": [
+        "passed_riddle4"
+      ]
+    },
+    {
+      "id": "sc-ch1-vein-riddle-q2",
+      "label": "Gold",
+      "keywords": [
+        "gold",
+        "silver",
+        "coin",
+        "wealth"
+      ],
+      "to": "sc-ch1-vein-riddle-wrong",
+      "transitionText": "'Gold,' you say. The voice sighs, and the door does not move."
+    },
+    {
+      "id": "sc-ch1-vein-riddle-q3",
+      "label": "Stone",
+      "keywords": [
+        "stone",
+        "rock",
+        "weight",
+        "mine"
+      ],
+      "to": "sc-ch1-vein-riddle-wrong",
+      "transitionText": "'Stone,' you say. The voice sighs, and the door does not move."
+    }
+  ],
+  "atmosphere": "pale stone, a voice like dust, the bottom of the world",
+  "kind": "scene"
+}

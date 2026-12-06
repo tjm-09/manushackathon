@@ -1,0 +1,131 @@
+{
+  "chapter": {
+    "id": "ch1",
+    "title": "Chapter 1: The Pale Heart",
+    "order": 1,
+    "synopsis": "Kuro and his sister Suzu are trapped in the Hollowdeep, the vast mine beneath the city of Cairn. Deeper down lies the Pale Heart — enough mournstone to free the Umber from the Illumine forever. But the mountain is listening, and the people in the dark have their own plans.",
+    "startsAt": "cs-ch1-prologue"
+  },
+  "missions": [
+    {
+      "id": "ms-ch1-pale-heart",
+      "title": "The Pale Heart",
+      "type": "main",
+      "briefing": "The entrance is sealed. The only way out is down — through the Gallery, the Drowned Stair and the Old Works, to the mother-vein at the bottom of the world. Keep Suzu alive.",
+      "startsAt": "sc-ch1-collapse",
+      "objectives": [
+        {
+          "id": "ob-ch1-main-1",
+          "text": "Find a way out of the Collapse",
+          "order": 1,
+          "completedBy": "sc-ch1-collapse-tunnel"
+        },
+        {
+          "id": "ob-ch1-main-2",
+          "text": "Cross the Whispering Gallery",
+          "order": 2,
+          "completedBy": "sc-ch1-gallery-pass"
+        },
+        {
+          "id": "ob-ch1-main-3",
+          "text": "Find Suzu in the Drowned Stair",
+          "order": 3,
+          "completedBy": "sc-ch1-suzu-found"
+        },
+        {
+          "id": "ob-ch1-main-4",
+          "text": "Reach the Pale Heart",
+          "order": 4,
+          "completedBy": "sc-ch1-vein"
+        },
+        {
+          "id": "ob-ch1-main-5",
+          "text": "Make the choice at the vein",
+          "order": 5,
+          "completedBy": "sc-ch1-final-choice"
+        }
+      ]
+    },
+    {
+      "id": "ms-ch1-borrowed-knife",
+      "title": "The Borrowed Knife",
+      "type": "side",
+      "briefing": "Toma helps. Toma smiles. Toma has a packed bag and a buyer's token from the High Terraces.",
+      "startsAt": "sc-ch1-market",
+      "objectives": [
+        {
+          "id": "ob-ch1-toma-1",
+          "text": "Meet Toma in the old survey camp",
+          "order": 1,
+          "completedBy": "sc-ch1-toma-meet"
+        },
+        {
+          "id": "ob-ch1-toma-2",
+          "text": "Learn what Toma is hiding",
+          "order": 2,
+          "completedBy": "sc-ch1-toma-plan"
+        },
+        {
+          "id": "ob-ch1-toma-3",
+          "text": "Deal with Toma at the Old Works",
+          "order": 3,
+          "completedBy": "sc-ch1-toma-decision"
+        }
+      ]
+    },
+    {
+      "id": "ms-ch1-surveyor",
+      "title": "The Surveyor",
+      "type": "side",
+      "briefing": "An Illumine surveyor is pinned under a rockfall. He knows what the Pale Heart is worth — and who will pay for it.",
+      "startsAt": "sc-ch1-gallery",
+      "objectives": [
+        {
+          "id": "ob-ch1-cael-1",
+          "text": "Free Cael Vane from the rockfall",
+          "order": 1,
+          "completedBy": "sc-ch1-gallery-cael-meet"
+        },
+        {
+          "id": "ob-ch1-cael-2",
+          "text": "Hear what Cael knows",
+          "order": 2,
+          "completedBy": "sc-ch1-gallery-cael-truth"
+        },
+        {
+          "id": "ob-ch1-cael-3",
+          "text": "Decide Cael's fate",
+          "order": 3,
+          "completedBy": "sc-ch1-gallery-cael-decision"
+        }
+      ]
+    },
+    {
+      "id": "ms-ch1-weeping-thing",
+      "title": "The Weeping Thing",
+      "type": "side",
+      "briefing": "Something enormous is crying in the Whispering Gallery. It hunts by sound, and it remembers being human.",
+      "startsAt": "sc-ch1-gallery",
+      "objectives": [
+        {
+          "id": "ob-ch1-mourner-1",
+          "text": "Meet the Mourner",
+          "order": 1,
+          "completedBy": "sc-ch1-gallery-mourner-meet"
+        },
+        {
+          "id": "ob-ch1-mourner-2",
+          "text": "Understand the Mourner",
+          "order": 2,
+          "completedBy": "sc-ch1-gallery-mourner-song"
+        },
+        {
+          "id": "ob-ch1-mourner-3",
+          "text": "Earn the Mourner's trust",
+          "order": 3,
+          "completedBy": "sc-ch1-gallery-mourner-ally"
+        }
+      ]
+    }
+  ]
+}

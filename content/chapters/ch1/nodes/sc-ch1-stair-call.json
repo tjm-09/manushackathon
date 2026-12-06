@@ -1,0 +1,66 @@
+{
+  "id": "sc-ch1-stair-call",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Calling into the Dark",
+  "summary": "Suzu's answer comes back wrong — or something answers for her.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-call-cue-01",
+      "kind": "narration",
+      "text": "You call her name. The mine gives it back to you, changed — a fraction deeper, a fraction slower, as if the dark has been practicing."
+    },
+    {
+      "id": "sc-ch1-stair-call-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-stair-call-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[very faint] …Kuro… it's cold…",
+      "azimuth": -40,
+      "distance": 9
+    },
+    {
+      "id": "sc-ch1-stair-call-cue-04",
+      "kind": "narration",
+      "text": "The bell rings again — but it is not coming from where the voice is."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-call-q1",
+      "label": "Follow the bell, not the voice",
+      "keywords": [
+        "bell",
+        "chime",
+        "trust",
+        "note"
+      ],
+      "to": "sc-ch1-stair-bell",
+      "transitionText": "You trust the bell, the way your father taught you."
+    },
+    {
+      "id": "sc-ch1-stair-call-q2",
+      "label": "Follow the voice",
+      "keywords": [
+        "voice",
+        "follow",
+        "sound",
+        "calling"
+      ],
+      "to": "sc-ch1-stair-call-voice",
+      "transitionText": "You follow the voice into the dark."
+    }
+  ],
+  "atmosphere": "an echo that answers too slowly",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

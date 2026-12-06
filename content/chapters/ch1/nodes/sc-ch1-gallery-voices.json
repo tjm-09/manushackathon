@@ -1,0 +1,98 @@
+{
+  "id": "sc-ch1-gallery-voices",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Voices in the Rock",
+  "summary": "The Gallery returns every voice changed — including one Suzu knows.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-voices-cue-01",
+      "kind": "narration",
+      "text": "The Gallery takes your footsteps and gives them back as other people's. A cough becomes a laugh. A drip becomes a word."
+    },
+    {
+      "id": "sc-ch1-gallery-voices-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 40,
+      "distance": 5
+    },
+    {
+      "id": "sc-ch1-gallery-voices-cue-03",
+      "kind": "narration",
+      "text": "Then Suzu stops walking. Her bell goes still."
+    },
+    {
+      "id": "sc-ch1-gallery-voices-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] That's Father. Kuro, that's Father's voice. He's calling my name.",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-gallery-voices-cue-05",
+      "kind": "narration",
+      "text": "And you hear it too — your father's voice, soft and tired, saying Suzu's name from somewhere in the rock."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-voices-q1",
+      "label": "Tell her it's only the echo",
+      "keywords": [
+        "echo",
+        "only",
+        "rock",
+        "tell"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You hold her shoulders and tell her the truth: the mountain is only repeating what it has already heard.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-gallery-voices-q2",
+      "label": "Let her listen a moment longer",
+      "keywords": [
+        "listen",
+        "longer",
+        "moment",
+        "let"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You let her stand there, listening, until the voice fades."
+    },
+    {
+      "id": "sc-ch1-gallery-voices-q3",
+      "label": "Call back to the voice",
+      "keywords": [
+        "call",
+        "back",
+        "answer",
+        "father"
+      ],
+      "to": "sc-ch1-gallery-voices-call",
+      "transitionText": "You open your mouth and call your father's name into the dark."
+    },
+    {
+      "id": "sc-ch1-gallery-voices-q4",
+      "label": "Take the left fork deeper",
+      "keywords": [
+        "fork",
+        "deeper",
+        "left",
+        "descend"
+      ],
+      "to": "sc-ch1-gallery-riddle",
+      "transitionText": "You leave the echoes behind and take the left fork down."
+    }
+  ],
+  "atmosphere": "echoes, a father's voice, a child's fear",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

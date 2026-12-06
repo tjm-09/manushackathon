@@ -1,0 +1,55 @@
+{
+  "id": "sc-ch1-works-riddle-wrong",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Fire Dims",
+  "summary": "The furnace waits, crackling softly.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-riddle-wrong-cue-01",
+      "kind": "narration",
+      "text": "The fire dims, then steadies. The voice crackles again, patient as ash."
+    },
+    {
+      "id": "sc-ch1-works-riddle-wrong-cue-02",
+      "kind": "narration",
+      "text": "\"Try again, child. I have all night. I am all night.\""
+    },
+    {
+      "id": "sc-ch1-works-riddle-wrong-cue-03",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-riddle-wrong-q1",
+      "label": "Try the riddle again",
+      "keywords": [
+        "riddle",
+        "again",
+        "try",
+        "answer"
+      ],
+      "to": "sc-ch1-works-riddle",
+      "transitionText": "You think again, hand on the warm iron."
+    },
+    {
+      "id": "sc-ch1-works-riddle-wrong-q2",
+      "label": "Leave the furnace alone",
+      "keywords": [
+        "leave",
+        "furnace",
+        "alone",
+        "back"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You step away from the heat."
+    }
+  ],
+  "atmosphere": "dying heat, a patient fire",
+  "kind": "scene"
+}
