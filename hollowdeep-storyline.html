@@ -252,6 +252,14 @@ const DATA = {"chapter": {"id": "ch1", "title": "Chapter 1: The Pale Heart", "or
 const FLAG_LABELS = {"suzu_trusts_you": "Suzu trusts you", "found_brass": "Miner's brass", "passed_riddle1": "Riddle I solved", "passed_riddle2": "Riddle II solved", "passed_riddle3": "Riddle III solved", "passed_riddle4": "Riddle IV solved", "passed_echo": "Echo code learned", "passed_drips": "Drip path read", "met_toma": "Met Toma", "toma_trusted": "Toma trusted", "wary_of_toma": "Wary of Toma", "toma_forgiven": "Toma forgiven", "toma_cast_out": "Toma cast out", "knows_toma_plan": "Knows Toma's plan", "pell_lamp": "Lantern of the Deep", "pell_rope": "Pell's rope", "pell_map": "Survey map", "mourner_understood": "Mourner understood", "mourner_ally": "Mourner ally", "cael_alive": "Cael alive", "cael_dead": "Cael dead", "cael_tied": "Cael bound", "has_cael_seal": "Cael's brass seal", "suzu_cough_worse": "Suzu's cough worse", "has_shard": "Mournstone shard", "lift_working": "Lift working", "bridge_trust": "Suzu's count", "bridge_roped": "the rope", "bridge_crawl": "a careful crawl"};
 const AUDIO_MAP = {"cs-ch1-prologue": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/bddiZeBscMedFLNs.mp3", "label": "The City of Cairn"}, "cs-ch1-opening": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/LywTXwevaveEgiOv.mp3", "label": "The Descent"}, "sc-ch1-collapse": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/HkbNtpMTewPaDqzV.mp3", "label": "The Collapse"}, "sc-ch1-toma-scout": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/imvbVDFWaHXGEsAa.mp3", "label": "The Old Survey Camp"}, "sc-ch1-bridge": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/aBONoUZcABWaotqd.mp3", "label": "The Broken Span"}, "sc-ch1-bridge-nerve": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/aBONoUZcABWaotqd.mp3", "label": "The Broken Span"}, "sc-ch1-bridge-clean": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/aBONoUZcABWaotqd.mp3", "label": "The Broken Span"}, "sc-ch1-gallery-cael-meet": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/arYIaNgTBjliKxmT.mp3", "label": "The Pinned Surveyor"}, "sc-ch1-gallery-cael-truth": {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/arYIaNgTBjliKxmT.mp3", "label": "The Pinned Surveyor"}};
 const FULL_AUDIO = {"url": "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/nzJOggGyErpvqKMj.mp3", "label": "The Way to the Gallery — full scene"};
+const SFX = {
+  drip: "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/ajPzxaxwqpsBQeGW.mp3",
+  crack: "https://files.manuscdn.com/user_upload_by_module/session_file/310519664125204594/kTmTDgQHeuWgZXZv.mp3"
+};
+const SFX_RULES = [
+  ["drip", ["drip", "drips", "dripping"]],
+  ["crack", ["crack", "cracks", "cracking", "gunshot"]]
+];
 const LS_KEY = "hollowdeep.reader.v1";
 const ENDINGS_KEY = "hollowdeep.reader.endings.v1";
 const TOTAL = Object.keys(DATA.nodes).length;
@@ -262,6 +270,8 @@ const audio = $("audio-el");
 let audioMode = "scene";        // "scene" follows the node; "full" plays the complete mix
 let audioUrl = null;
 let audioPausedByUser = false;
+let cuePos = 0;                 // how many cues of the current scene are revealed
+let soundPlayedFor = -1;
 
 function emptyState(){
   return {nodeId: DATA.start, flags: {}, visited: [], path: [], history: [], choices: 0};
@@ -296,8 +306,10 @@ function render(){
   $("bar").style.width = Math.min(100, (state.visited.length / TOTAL) * 100) + "%";
   syncAudio(node);
 
+  const dc = node.cues.filter(c => c.kind !== "sfx");
   const cues = $("cues"); cues.innerHTML = "";
-  node.cues.forEach(cue => {
+  const shown = dc.slice(0, Math.min(cuePos, dc.length - 1) + 1);
+  shown.forEach(cue => {
     const div = document.createElement("div");
     div.className = "cue " + cue.kind;
     if (cue.kind === "dialogue"){
@@ -315,8 +327,26 @@ function render(){
     cues.appendChild(div);
   });
 
+  if (dc.length && soundPlayedFor !== cuePos){
+    playCueSound(dc[cuePos]);
+    soundPlayedFor = cuePos;
+  }
+
   $("choices").innerHTML = "";
-  if (node.isEnding){
+  if (dc.length && cuePos < dc.length - 1){
+    const b = document.createElement("button");
+    b.className = "choice";
+    b.id = "btn-next-cue";
+    b.innerHTML = '<span class="label">Continue</span><span class="kw">next line</span>';
+    b.onclick = advanceCue;
+    $("choices").appendChild(b);
+    const r = document.createElement("button");
+    r.className = "ghost";
+    r.textContent = "Reveal all";
+    r.onclick = revealAll;
+    $("choices").appendChild(r);
+    $("hint").innerHTML = "Click to continue · press <kbd>Space</kbd>";
+  } else if (node.isEnding){
     const b = document.createElement("button");
     b.className = "choice";
     b.innerHTML = '<span class="label">See how it ends</span>';
@@ -328,6 +358,17 @@ function render(){
     const n = node.choices.length;
     $("hint").innerHTML = "Choose the next path · press " + (n === 1 ? "<kbd>1</kbd>" : "<kbd>1</kbd>–<kbd>" + n + "</kbd>");
   }
+}
+function advanceCue(){
+  const node = DATA.nodes[state.nodeId];
+  const dc = node.cues.filter(c => c.kind !== "sfx");
+  if (cuePos < dc.length - 1){ cuePos++; render(); }
+}
+function revealAll(){
+  const node = DATA.nodes[state.nodeId];
+  const dc = node.cues.filter(c => c.kind !== "sfx");
+  cuePos = Math.max(0, dc.length - 1);
+  render();
 }
 function renderChoices(node){
   const wrap = $("choices"); wrap.innerHTML = "";
@@ -356,6 +397,7 @@ function choose(q){
 function goTo(id){
   if (!DATA.nodes[id]){ toast("This passage is lost in the dark."); return; }
   state.nodeId = id;
+  cuePos = 0; soundPlayedFor = -1;
   if (!state.visited.includes(id)) state.visited.push(id);
   state.path.push(id);
   save(); render();
@@ -365,10 +407,27 @@ function back(){
   if (!state.history.length){ toast("There is nothing behind you but rock."); return; }
   const prev = state.history.pop();
   state = Object.assign(emptyState(), prev);
+  cuePos = 0; soundPlayedFor = -1;
   save(); render();
 }
 
 /* ---------------------------------------------------------------- audio */
+function playSfx(name){
+  const url = SFX[name];
+  if (!url) return;
+  const a = new Audio(url);
+  a.volume = 0.75;
+  a.play().catch(() => {});
+}
+function playCueSound(cue){
+  if (!cue || !cue.text) return;
+  const t = cue.text.toLowerCase();
+  for (const [name, words] of SFX_RULES){
+    if (words.some(w => t.includes(w))){ playSfx(name); return; }
+  }
+}
+Object.values(SFX).forEach(u => { const a = new Audio(); a.preload = "auto"; a.src = u; });
+
 function fmtTime(s){
   if (!isFinite(s)) return "0:00";
   const m = Math.floor(s / 60), r = Math.floor(s % 60);
@@ -532,6 +591,7 @@ function begin(fresh){
   stopSceneAudio();
   const saved = fresh ? null : load();
   state = saved || emptyState();
+  cuePos = 0; soundPlayedFor = -1;
   state.history = [];
   if (!state.visited.includes(state.nodeId)) state.visited.push(state.nodeId);
   if (!state.path.length) state.path.push(state.nodeId);
@@ -577,6 +637,10 @@ document.addEventListener("keydown", (e) => {
     return;
   }
   if (!$("journal").classList.contains("hidden")) return;
+  if (e.key === " " || e.key === "Enter"){
+    const b = $("btn-next-cue");
+    if (b){ e.preventDefault(); b.click(); return; }
+  }
   if (e.key === "ArrowLeft" || e.key === "Backspace"){ e.preventDefault(); back(); }
   if (/^[1-9]$/.test(e.key)){
     const idx = parseInt(e.key, 10) - 1;
