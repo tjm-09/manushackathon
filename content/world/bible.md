@@ -8,7 +8,7 @@
 
 ## 1. Elevator Pitch
 
-Cairn is a city built in tiers on a cliff: the Illumine live in the sunlight at the top, and the Umber live in the dark at the bottom, digging mournstone out of the Hollowdeep so the rich can keep their lamps lit. Kuro, sixteen, and his nine-year-old sister Suzu are caught in a collapse far below the closed lower shafts. The only way out is down — through the Whispering Gallery, the Drowned Stair and the Old Works — to the Pale Heart, the mother-vein that the Mining Court has kept secret for forty years. Whoever holds the Heart holds the light of Cairn. But the mountain is cracking, Suzu is coughing, and everyone Kuro meets in the dark wants something from him.
+Cairn is a city built in tiers on a cliff: the Illumine live in the sunlight at the top, and the Umber live in the dark at the bottom, digging mournstone out of the Hollowdeep so the rich can keep their lamps lit. Kuro, sixteen, blind since a lamp-fire at ten, and his nine-year-old sister Suzu — his eyes — are caught in a collapse far below the closed lower shafts. The only way out is down — through the Whispering Gallery, the Drowned Stair and the Old Works — to the Pale Heart, the mother-vein that the Mining Court has kept secret for forty years. Whoever holds the Heart holds the light of Cairn. But the mountain is cracking, Suzu is coughing, and everyone Kuro meets in the dark wants something from him.
 
 This is a story about the price of light, and about what a brother will trade for a sister.
 
@@ -67,6 +67,7 @@ It is also poison. Cutting it releases a fine dust that the miners call "the gre
 |---|---|---|
 | **The Collapse** | A timbered junction crushed by a fall; the way up is sealed | Kuro and Suzu are trapped; first riddle; the way down opens |
 | **The Old Survey Camp** | A Mining Court survey station on a ledge, sealed forty years ago and never opened; one lantern burns there | Pell, a lone scavenger trapped by the same blast, trades from his pack; Toma, a miner cut off from his shift, joins |
+| **The Broken Span** | A haulage bridge of rotten boards over a sump, broken in the middle | Suzu talks Kuro across the gap; trusting her count, roping together or crawling decides how it goes |
 | **The Whispering Gallery** | A cavern where every sound returns changed; home of the Mourner | Echo-knock puzzle, the voice riddle, the Mourner, Cael's rockfall |
 | **The Drowned Stair** | A flooded spiral of iron steps, loud with dripping | The drip-step puzzle; Suzu's bell is heard; Suzu is found |
 | **The Old Works** | A dead pumping station and furnace with one working lift | Furnace valve, lift riddle, Toma's plan, the lift down |
@@ -78,11 +79,11 @@ It is also poison. Cutting it releases a fine dust that the miners call "the gre
 
 ### Kuro — the player
 
-Sixteen, Umber, a hauler's son with a bad temper and a good memory. He has been told all his life to keep his head down, and he has never once managed it. His father died of the grey cough two winters ago; his mother works in the Illumine kitchens and comes home smelling of other people's food. Kuro's one soft place is Suzu. He is the player's hands and voice; the game never shows him, only hears him.
+Sixteen, Umber, a hauler's son with a bad temper and a good memory. He lost his sight at ten, in a lamp-fire in the Undercroft, and he has navigated the world by sound and touch ever since: he knows the pithead by its echoes, and he can hear mournstone humming through a wall. Suzu is his eyes and he is her courage. He came down into the Hollowdeep because he heard the Pale Heart humming through the floor of their room, and she came with him because he cannot see the drop. His father died of the grey cough two winters ago; his mother works in the Illumine kitchens and comes home smelling of other people's food. Kuro's one soft place is Suzu. He is the player's hands and voice; the game never shows him, only hears him.
 
 ### Suzu — the sister
 
-Nine years old. Quick, brave, talks too much when she is frightened, and wears their father's brass bell on her wrist so Kuro can find her in the dark. She believes her brother can do anything, and she is the only person who can make him believe it too. She has started to cough. She is the reason every choice at the end is unbearable.
+Nine years old. Quick, brave, talks too much when she is frightened, and wears their father's brass bell on her wrist so Kuro can find her in the dark. She is Kuro's eyes down here: she walks ahead and calls out every step — left foot, rung, gap, don't move — and she is more frightened of getting it wrong than of the dark. She believes her brother can do anything, and she is the only person who can make him believe it too. When the stair takes her, Kuro is alone in the dark for the first time in his life. She has started to cough. She is the reason every choice at the end is unbearable.
 
 ### Toma — the borrowed knife
 
@@ -123,7 +124,8 @@ Every character relationship is tracked by a flag, and flags gate the endings.
 
 | Flag | Set by | Effect |
 |---|---|---|
-| `suzu_trusts_you` | Comforting Suzu in the Gallery, promising her in the Stair | Required for the good and secret endings |
+| `suzu_trusts_you` | Comforting Suzu in the Gallery, promising her in the Stair, trusting her count at the Broken Span | Required for the good and secret endings |
+| `bridge_trust` / `bridge_roped` / `bridge_crawl` | The Broken Span | Which way across the gap is open on the far side |
 | `toma_trusted` / `wary_of_toma` | The survey camp and the Old Works | Whether Toma is forgiven or cast out |
 | `toma_forgiven` | Forgiving Toma at the Works | Unlocks the betrayal branch at the vein |
 | `knows_toma_plan` | Confronting or overhearing Toma | Extra dialogue at the vein |
@@ -180,4 +182,4 @@ Audio-first rules: every scene must work with the screen off. Narration carries 
 
 ## 12. Contract Notes
 
-Content lives under `content/` in the Wispr Quest shared JSON contract: `chapters/ch1/nodes/*.json` (82 nodes: 80 scenes, 2 cutscenes, 5 hubs, 5 endings), `characters/*.json` (5 characters, 13 facts), `chapters/ch1/missions.json` (1 chapter, 4 missions, 13 objectives), and this bible. Every scene carries 2–4 choices with 4–5 keywords each, no duplicate keywords within a scene, dialogue cues bound to valid character IDs, and every `requiresFlags` flag set somewhere in the chapter. The chapter starts at `cs-ch1-opening` and the main mission is `ms-ch1-pale-heart`.
+Content lives under `content/` in the Wispr Quest shared JSON contract: `chapters/ch1/nodes/*.json` (88 nodes: 86 scenes, 2 cutscenes, 5 hubs, 5 endings), `characters/*.json` (5 characters, 14 facts), `chapters/ch1/missions.json` (1 chapter, 4 missions, 13 objectives), and this bible. Every scene carries 2–4 choices with 4–5 keywords each, no duplicate keywords within a scene, dialogue cues bound to valid character IDs, and every `requiresFlags` flag set somewhere in the chapter. The chapter starts at `cs-ch1-opening` and the main mission is `ms-ch1-pale-heart`.

@@ -9,7 +9,7 @@
     {
       "id": "sc-ch1-gallery-cael-truth-cue-01",
       "kind": "narration",
-      "text": "The slab rolls aside. Cael stands, brushes the dust from his coat, and smiles as though you had handed him a cup of tea."
+      "text": "The slab rolls aside. You hear Cael stand and brush the dust from his coat, and his voice is smiling as though you had handed him a cup of tea."
     },
     {
       "id": "sc-ch1-gallery-cael-truth-cue-02",
@@ -47,7 +47,7 @@
         "fate"
       ],
       "to": "sc-ch1-gallery-cael-decision",
-      "transitionText": "You step back and look at him — the coat, the smile, the arithmetic behind his eyes."
+      "transitionText": "You step back and listen to him — the coat, the smile, the arithmetic behind his voice."
     },
     {
       "id": "sc-ch1-gallery-cael-truth-q2",

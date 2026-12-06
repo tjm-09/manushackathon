@@ -22,13 +22,21 @@
     {
       "id": "sc-ch1-gallery-cael-meet-cue-03",
       "kind": "narration",
-      "text": "A young man is pinned from the waist down under a slab, his coat torn, his hands scratched. His voice is polished even now, every word in its place."
+      "text": "You find a young man pinned from the waist down under a slab. His coat is torn under your hands, and his voice is polished even now, every word in its place."
     },
     {
       "id": "sc-ch1-gallery-cael-meet-cue-04",
       "kind": "dialogue",
       "characterId": "chr-cael",
       "text": "Cael Vane, Surveyor of the Second Terrace. I would be profoundly grateful if you would move this rock. There is a good fellow.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "Ah. You cannot see me. That is a mercy I did not expect to be granted today.",
       "azimuth": 0,
       "distance": 2
     }

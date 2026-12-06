@@ -1,0 +1,110 @@
+{
+  "id": "sc-ch1-bridge-nerve",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Gap",
+  "summary": "Halfway across, a board cracks like a knuckle.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-bridge-nerve-cue-01",
+      "kind": "narration",
+      "text": "Halfway across, a board cracks like a knuckle under your knee. The sound goes down into the sump and does not come back."
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 5
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[sharp] Stop. Stop, Kuro, don't move — the gap is right in front of you. Your foot's on the last good board.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-cue-04",
+      "kind": "narration",
+      "text": "You feel the edge with your toe: a lip of splintered wood, then nothing. The water below is a cold breath on your face."
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "It's two steps. I'm here. I'm right here. Just — jump when I say.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-bridge-nerve-q1",
+      "label": "Jump on her count",
+      "keywords": [
+        "jump",
+        "count",
+        "three",
+        "go"
+      ],
+      "to": "sc-ch1-bridge-clean",
+      "transitionText": "She counts. One. Two. Three. You jump into the dark toward her voice.",
+      "requiresFlags": [
+        "bridge_trust"
+      ]
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-q2",
+      "label": "Step across on the taut rope",
+      "keywords": [
+        "rope",
+        "step",
+        "taut",
+        "across"
+      ],
+      "to": "sc-ch1-bridge-rope",
+      "transitionText": "You take the rope in both hands and step off the edge, letting it take your weight, and Suzu braces against the far rail with her whole body.",
+      "requiresFlags": [
+        "bridge_roped"
+      ]
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-q3",
+      "label": "Feel the far edge with your foot",
+      "keywords": [
+        "feel",
+        "edge",
+        "foot",
+        "slide"
+      ],
+      "to": "sc-ch1-bridge-costly",
+      "transitionText": "You lie flat and slide forward until your fingers find the far boards, then pull yourself across, slow as a seal.",
+      "requiresFlags": [
+        "bridge_crawl"
+      ]
+    },
+    {
+      "id": "sc-ch1-bridge-nerve-q4",
+      "label": "Reach for her hand",
+      "keywords": [
+        "reach",
+        "hand",
+        "lunge",
+        "grab"
+      ],
+      "to": "sc-ch1-bridge-messy",
+      "transitionText": "You lunge for the sound of her voice. Your hand closes on her wrist — and the board under your knee lets go."
+    }
+  ],
+  "atmosphere": "a splintered edge, a cold breath from below, her voice",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

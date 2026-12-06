@@ -1,0 +1,88 @@
+{
+  "id": "sc-ch1-bridge-costly",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Price of a Board",
+  "summary": "Kuro crawls across, and Suzu pays for the dust.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-bridge-costly-cue-01",
+      "kind": "narration",
+      "text": "You pull yourself onto the far side and lie there, breathing. Your palms are full of splinters and your knee is wet with something warm."
+    },
+    {
+      "id": "sc-ch1-bridge-costly-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-bridge-costly-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "You're bleeding. Kuro, your knee—",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-bridge-costly-cue-04",
+      "kind": "narration",
+      "text": "She tears a strip from her sleeve and ties it around your leg with the fierce, clumsy knots of a child who has watched adults do this and never done it herself."
+    },
+    {
+      "id": "sc-ch1-bridge-costly-cue-05",
+      "kind": "narration",
+      "text": "The dust you kicked up settles over both of you. She coughs — once, twice, the dry sound that has been following her since the Collapse — and pretends she didn't."
+    },
+    {
+      "id": "sc-ch1-bridge-costly-cue-06",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "I'm fine. Don't look at me like that. I'm fine.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-bridge-costly-q1",
+      "label": "Go on toward the echo",
+      "keywords": [
+        "echo",
+        "gallery",
+        "on",
+        "go"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You get up and walk toward the sound of the Gallery.",
+      "setsFlags": [
+        "suzu_cough_worse"
+      ]
+    },
+    {
+      "id": "sc-ch1-bridge-costly-q2",
+      "label": "Rest until her cough settles",
+      "keywords": [
+        "rest",
+        "cough",
+        "settle",
+        "minute"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You sit together until the coughing stops, and then you go on.",
+      "setsFlags": [
+        "suzu_cough_worse"
+      ]
+    }
+  ],
+  "atmosphere": "splinters, a torn sleeve, a cough held back",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

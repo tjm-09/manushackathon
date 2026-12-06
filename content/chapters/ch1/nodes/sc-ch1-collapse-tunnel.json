@@ -20,11 +20,19 @@
     },
     {
       "id": "sc-ch1-collapse-tunnel-cue-03",
-      "kind": "narration",
-      "text": "Far ahead, a light that should not exist down here: one small lantern glow, steady, where no Illumine lamp would burn."
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. There's a light. A little one, far down the tunnel. It's steady — lamps don't burn steady down here.",
+      "azimuth": 0,
+      "distance": 6
     },
     {
       "id": "sc-ch1-collapse-tunnel-cue-04",
+      "kind": "narration",
+      "text": "You can't see it. You can hear the hum of it, faint and cold, and smell the iron of an old lantern."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-05",
       "kind": "dialogue",
       "characterId": "chr-suzu",
       "text": "Kuro. Someone's down here. A real person. I heard a cough.",
@@ -32,7 +40,7 @@
       "distance": 8
     },
     {
-      "id": "sc-ch1-collapse-tunnel-cue-05",
+      "id": "sc-ch1-collapse-tunnel-cue-06",
       "kind": "narration",
       "text": "The tunnel widens ahead, and with it the sound of water and old rails creaking — and then silence."
     }

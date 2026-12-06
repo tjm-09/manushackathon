@@ -9,7 +9,7 @@
     {
       "id": "sc-ch1-market-pell-cue-01",
       "kind": "narration",
-      "text": "The cough belongs to a thin man with a scar that pulls his smile sideways. He is sitting against the crates with one leg bound in a strip of tent canvas, and a low iron lantern burning beside him."
+      "text": "The cough belongs to a thin man. You hear him shift against the crates, one leg dragging, canvas pulled tight around it. The cold of his lantern reaches you before his voice does."
     },
     {
       "id": "sc-ch1-market-pell-cue-02",
@@ -21,11 +21,32 @@
     },
     {
       "id": "sc-ch1-market-pell-cue-03",
-      "kind": "narration",
-      "text": "A pack lies open at his feet: a coil of rope, the lantern, a cracked leather map tube. Everything he owns, laid out where he can reach it."
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Eyes like a cave fish, though. You've been in the dark longer than the rest of us, haven't you?",
+      "azimuth": 0,
+      "distance": 2
     },
     {
       "id": "sc-ch1-market-pell-cue-04",
+      "kind": "narration",
+      "text": "You tell him all your life. He grunts, and you hear the smile in it."
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Good. Down here that's a trade.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-06",
+      "kind": "narration",
+      "text": "He nudges a pack open with his boot: the clink of a coil of rope, the tap of a map tube, the hum of the lantern. Everything he owns, laid out where he can reach it."
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-07",
       "kind": "dialogue",
       "characterId": "chr-pell",
       "text": "Pell. Came in through the old ventilation shaft to strip this place. Then the mountain shut the door behind me. Same as you, I'd wager.",
@@ -44,7 +65,7 @@
         "glass"
       ],
       "to": "sc-ch1-pell-lantern",
-      "transitionText": "You crouch beside the lantern and look at the pale stone inside it."
+      "transitionText": "You crouch beside the lantern and run your thumb over the pale stone inside it."
     },
     {
       "id": "sc-ch1-market-pell-q2",

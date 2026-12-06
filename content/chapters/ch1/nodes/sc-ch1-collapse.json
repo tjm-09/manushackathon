@@ -9,7 +9,7 @@
     {
       "id": "sc-ch1-collapse-cue-01",
       "kind": "narration",
-      "text": "Dust hangs in the air like grey snow. Behind you, the entrance is a wall of broken rock; ahead, the mine breathes — a slow, wet draft from somewhere deep."
+      "text": "Dust settles on your skin like grey snow. Behind you, the entrance is a wall of broken rock; ahead, the mine breathes — a slow, wet draft from somewhere deep."
     },
     {
       "id": "sc-ch1-collapse-cue-02",
@@ -34,12 +34,20 @@
       "id": "sc-ch1-collapse-cue-05",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Kuro? My bell still works. See? It still works.",
+      "text": "Kuro? My bell still works. Listen. It still works.",
       "azimuth": -15,
       "distance": 1
     },
     {
       "id": "sc-ch1-collapse-cue-06",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "There's a gap on your left. Big enough to walk through. I'll go first and tell you where the rocks are.",
+      "azimuth": -15,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-cue-07",
       "kind": "narration",
       "text": "You are in the Collapse, at the mouth of the Hollowdeep, with no way back up."
     }
@@ -55,7 +63,7 @@
         "rock"
       ],
       "to": "sc-ch1-collapse-inspect",
-      "transitionText": "You run your hands over the broken rock, looking for a gap."
+      "transitionText": "You run your hands over the broken rock, feeling for a gap."
     },
     {
       "id": "sc-ch1-collapse-q2",

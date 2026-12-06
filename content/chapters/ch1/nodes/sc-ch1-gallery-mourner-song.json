@@ -35,6 +35,19 @@
       "id": "sc-ch1-gallery-mourner-song-cue-05",
       "kind": "narration",
       "text": "It reaches out — long fingers, cold as cave water — and touches your face, very gently, the way the blind read a page."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-06",
+      "kind": "narration",
+      "text": "Its fingers find your eyes, and stop there, and something in its breathing changes."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-song-cue-07",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "[quietly] …you too…",
+      "azimuth": 0,
+      "distance": 1
     }
   ],
   "choices": [

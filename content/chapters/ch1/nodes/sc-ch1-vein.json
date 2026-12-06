@@ -9,7 +9,7 @@
     {
       "id": "sc-ch1-vein-cue-01",
       "kind": "narration",
-      "text": "The door opens onto a cathedral."
+      "text": "The door opens, and the air changes. The echo changes. You are in a space so wide that your own breathing comes back to you late, from a ceiling you cannot imagine."
     },
     {
       "id": "sc-ch1-vein-cue-02",
@@ -21,7 +21,7 @@
     {
       "id": "sc-ch1-vein-cue-03",
       "kind": "narration",
-      "text": "Mournstone rises around you in pillars and arches, black and veined with pale light. The light does not flicker. It breathes, slow as a sleeping animal."
+      "text": "The cold light finds your face. It is the first light you have felt in six years, and it does not flicker; it breathes, slow as a sleeping animal."
     },
     {
       "id": "sc-ch1-vein-cue-04",
@@ -32,12 +32,20 @@
       "id": "sc-ch1-vein-cue-05",
       "kind": "dialogue",
       "characterId": "chr-suzu",
-      "text": "Kuro. Kuro, it's beautiful. It's the most beautiful thing I've ever heard.",
-      "azimuth": -10,
-      "distance": 1
+      "text": "[whispering] Kuro. It's beautiful. It's the most beautiful thing I've ever seen. There are pillars — black, with light inside them, like the veins in marble. It goes up and up. I can't see the top."
     },
     {
       "id": "sc-ch1-vein-cue-06",
+      "kind": "narration",
+      "text": "She is quiet for a moment. Then, very carefully, the way she does everything that matters: 'I wish you could see it.'"
+    },
+    {
+      "id": "sc-ch1-vein-cue-07",
+      "kind": "narration",
+      "text": "You tell her to keep describing it. She does — the arches, the pale veins, the way the light pools on the floor like water — and you listen with your eyes closed, which is how you always listen."
+    },
+    {
+      "id": "sc-ch1-vein-cue-08",
       "kind": "narration",
       "text": "The ceiling above you creaks. Dust sifts down. The mountain is listening."
     }

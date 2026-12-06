@@ -29,7 +29,7 @@
     {
       "id": "sc-ch1-works-cough-cue-04",
       "kind": "narration",
-      "text": "She smiles, and there is dust on her teeth."
+      "text": "She laughs, and it turns into a cough."
     }
   ],
   "choices": [
@@ -43,7 +43,7 @@
         "drink"
       ],
       "to": "sc-ch1-works",
-      "transitionText": "You give her the waterskin and watch her drink.",
+      "transitionText": "You give her the waterskin and wait until she has finished.",
       "setsFlags": [
         "suzu_trusts_you",
         "suzu_cough_worse"

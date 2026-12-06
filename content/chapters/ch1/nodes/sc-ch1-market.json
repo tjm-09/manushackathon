@@ -9,7 +9,7 @@
     {
       "id": "sc-ch1-market-cue-01",
       "kind": "narration",
-      "text": "The haulage line ends at an old Mining Court survey station: a stone platform, collapsed canvas tents, crates split open by forty years of damp."
+      "text": "Your boots find a stone platform. Canvas sags somewhere to your left, and a crate shifts under your hand, split by forty years of damp."
     },
     {
       "id": "sc-ch1-market-cue-02",
@@ -20,18 +20,26 @@
     },
     {
       "id": "sc-ch1-market-cue-03",
-      "kind": "narration",
-      "text": "The station lamps are all dead. One lantern burns low behind a stack of crates — and from that direction, a cough."
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "There's one lamp burning. Behind the crates. It's low, like someone turned it down.",
+      "azimuth": -20,
+      "distance": 2
     },
     {
       "id": "sc-ch1-market-cue-04",
+      "kind": "narration",
+      "text": "You feel the cold of it on your face before she finishes speaking. Then, from behind the crates, a cough."
+    },
+    {
+      "id": "sc-ch1-market-cue-05",
       "kind": "sfx",
       "sfxPrompt": "",
       "azimuth": -20,
       "distance": 2
     },
     {
-      "id": "sc-ch1-market-cue-05",
+      "id": "sc-ch1-market-cue-06",
       "kind": "dialogue",
       "characterId": "chr-suzu",
       "text": "[whispers] Kuro. Someone's here. Someone's actually here.",
@@ -39,7 +47,7 @@
       "distance": 1
     },
     {
-      "id": "sc-ch1-market-cue-06",
+      "id": "sc-ch1-market-cue-07",
       "kind": "narration",
       "text": "You close your hand around her bell before it can ring."
     }
@@ -83,15 +91,15 @@
     },
     {
       "id": "sc-ch1-market-q4",
-      "label": "Head deeper toward the Gallery",
+      "label": "Take the old haulage line deeper",
       "keywords": [
-        "gallery",
+        "haulage",
+        "line",
         "deeper",
-        "head",
-        "on"
+        "go"
       ],
-      "to": "sc-ch1-gallery",
-      "transitionText": "You leave the camp behind and walk into the echo."
+      "to": "sc-ch1-bridge",
+      "transitionText": "You leave the camp behind and follow the rails into the dark."
     }
   ],
   "atmosphere": "dust, dead lamps, forty years of silence",

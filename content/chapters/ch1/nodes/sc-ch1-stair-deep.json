@@ -8,18 +8,26 @@
   "cues": [
     {
       "id": "sc-ch1-stair-deep-cue-01",
-      "kind": "narration",
-      "text": "The pool is wide and still. On the far side, a faint orange glow — furnace light, old and patient."
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "There's a light across the water. Orange. Like a furnace, but old.",
+      "azimuth": -10,
+      "distance": 1
     },
     {
       "id": "sc-ch1-stair-deep-cue-02",
+      "kind": "narration",
+      "text": "You feel the heat of it on your face, faint as a memory."
+    },
+    {
+      "id": "sc-ch1-stair-deep-cue-03",
       "kind": "sfx",
       "sfxPrompt": "",
       "azimuth": 0,
       "distance": 7
     },
     {
-      "id": "sc-ch1-stair-deep-cue-03",
+      "id": "sc-ch1-stair-deep-cue-04",
       "kind": "dialogue",
       "characterId": "chr-suzu",
       "text": "The Old Works. Father used to say they stopped using it when the lower shafts flooded. He said it still breathes.",

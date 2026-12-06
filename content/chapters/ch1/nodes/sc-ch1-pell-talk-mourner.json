@@ -38,20 +38,20 @@
         "back",
         "leave"
       ],
-      "to": "sc-ch1-market-pell",
+      "to": "sc-ch1-market",
       "transitionText": "You tuck the advice away with the map."
     },
     {
       "id": "sc-ch1-pell-talk-mourner-q2",
-      "label": "Ask what it looks like",
+      "label": "Ask what it's like",
       "keywords": [
-        "looks",
         "like",
-        "see",
-        "ask"
+        "facing",
+        "ask",
+        "meet"
       ],
       "to": "sc-ch1-pell-talk-mourner-look",
-      "transitionText": "You ask him what you'll be looking at, if you ever see it."
+      "transitionText": "You ask him what you'll be facing, if you ever meet it."
     }
   ],
   "atmosphere": "a scavenger's wisdom, lantern light",

@@ -22,7 +22,7 @@
     {
       "id": "sc-ch1-toma-decision-cue-03",
       "kind": "narration",
-      "text": "He does not reach for the knife. He looks tired, and for the first time, honest."
+      "text": "He does not reach for the knife. He sounds tired, and for the first time, honest."
     },
     {
       "id": "sc-ch1-toma-decision-cue-04",
@@ -74,7 +74,7 @@
         "go"
       ],
       "to": "sc-ch1-works",
-      "transitionText": "You put a shard in his hand. He stares at it like it might bite.",
+      "transitionText": "You put a shard in his hand. He goes very still.",
       "setsFlags": [
         "toma_cast_out"
       ]

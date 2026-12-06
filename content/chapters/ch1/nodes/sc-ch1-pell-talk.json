@@ -58,7 +58,7 @@
         "step",
         "leave"
       ],
-      "to": "sc-ch1-market-pell",
+      "to": "sc-ch1-market",
       "transitionText": "You nod and step away from the pack."
     }
   ],
