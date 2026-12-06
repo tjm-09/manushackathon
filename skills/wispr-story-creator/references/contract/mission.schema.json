@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mission.schema.json",
+  "title": "Missions file for a chapter",
+  "type": "object",
+  "required": ["chapter", "missions"],
+  "properties": {
+    "chapter": {
+      "type": "object",
+      "required": ["id", "title", "order", "synopsis", "startsAt"],
+      "properties": {
+        "id": { "type": "string" }, "title": { "type": "string" }, "order": { "type": "integer" },
+        "synopsis": { "type": "string" }, "startsAt": { "type": "string" }, "nextChapter": { "type": "string" }
+      }
+    },
+    "missions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "type", "briefing", "startsAt", "objectives"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^ms-[a-z0-9-]+$" },
+          "title": { "type": "string" },
+          "type": { "enum": ["main", "side"] },
+          "briefing": { "type": "string" },
+          "startsAt": { "type": "string" },
+          "objectives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "text", "order", "completedBy"],
+              "properties": {
+                "id": { "type": "string" }, "text": { "type": "string" },
+                "order": { "type": "integer" }, "completedBy": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
