@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "character.schema.json",
+  "title": "Character",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "role",
+    "persona",
+    "voicePrompt",
+    "talkable"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^chr-[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "persona": {
+      "type": "string",
+      "description": "Personality, speech style, what they want. Used for scripts and NPC chat"
+    },
+    "voicePrompt": {
+      "type": "string",
+      "description": "ElevenLabs Voice Design prompt: age, gender, accent, tone, pace"
+    },
+    "voiceId": {
+      "type": "string",
+      "description": "Filled by Content creator after Voice Design"
+    },
+    "talkable": {
+      "type": "boolean",
+      "description": "true = free conversation showcase character"
+    },
+    "knows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^fact-[a-z0-9-]+$"
+          },
+          "text": {
+            "type": "string"
+          },
+          "availableAfter": {
+            "type": "string",
+            "description": "node id the player must have visited"
+          },
+          "flagOnReveal": {
+            "type": "string"
+          },
+          "reluctance": {
+            "enum": [
+              "freely",
+              "if-asked",
+              "if-persuaded"
+            ]
+          }
+        }
+      }
+    },
+    "neverReveals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Topics to deflect, e.g. future plot"
+    },
+    "accentPrompt": {
+      "type": "string",
+      "description": "Put in front of each line as an ElevenLabs v3 tag, e.g. 'with a heavy Japanese accent'. Stops English voices drifting to other accents (V1 lesson)"
+    },
+    "openingPhrase": {
+      "type": "string",
+      "description": "Optional short Japanese phrase the character opens with before speaking English (V1 convention)"
+    },
+    "voiceSettings": {
+      "type": "object",
+      "description": "Frozen before bulk render - changing them invalidates every cached clip",
+      "properties": {
+        "modelId": {
+          "type": "string"
+        },
+        "stability": {
+          "type": "number"
+        },
+        "similarityBoost": {
+          "type": "number"
+        },
+        "style": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}
