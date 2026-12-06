@@ -1,0 +1,68 @@
+{
+  "id": "sc-ch1-toma-scout-want",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Toma's Price",
+  "summary": "Toma says he only wants out — and his eyes say something else.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-toma-scout-want-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "Nothing. A share of whatever you find, maybe. I'm not a saint — I'm just not an Illumine.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-toma-scout-want-cue-02",
+      "kind": "narration",
+      "text": "He says it lightly. But for a moment, before the smile, something in his voice had teeth."
+    },
+    {
+      "id": "sc-ch1-toma-scout-want-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "Come on. The Gallery's not getting quieter.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-toma-scout-want-q1",
+      "label": "Head for the Gallery together",
+      "keywords": [
+        "gallery",
+        "together",
+        "head",
+        "go"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You let it go and follow him into the echo."
+    },
+    {
+      "id": "sc-ch1-toma-scout-want-q2",
+      "label": "Watch him carefully from now on",
+      "keywords": [
+        "watch",
+        "carefully",
+        "eyes",
+        "him"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You keep his back in view the whole way.",
+      "setsFlags": [
+        "wary_of_toma"
+      ]
+    }
+  ],
+  "atmosphere": "an easy answer, a flicker",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-borrowed-knife"
+  ],
+  "characters": [
+    "chr-toma"
+  ]
+}

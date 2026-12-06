@@ -1,0 +1,79 @@
+{
+  "id": "sc-ch1-suzu-found",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Suzu, Found",
+  "summary": "Suzu is wedged in a pocket of rock, alive and shaking.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-suzu-found-cue-01",
+      "kind": "narration",
+      "text": "She is wedged in a pocket of rock with her knees against her chest, her bell caught in her sleeve. Her face is wet."
+    },
+    {
+      "id": "sc-ch1-suzu-found-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[crying] You came. You came, you came, you said you would—",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-suzu-found-cue-03",
+      "kind": "narration",
+      "text": "You pull her out, and she holds onto your coat with both fists."
+    },
+    {
+      "id": "sc-ch1-suzu-found-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Don't let go. Promise. Don't let go even when we're out.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-suzu-found-q1",
+      "label": "Promise and hold her close",
+      "keywords": [
+        "promise",
+        "hold",
+        "close",
+        "safe"
+      ],
+      "to": "sc-ch1-stair-deep",
+      "transitionText": "You promise, and she believes you the way only a sister can.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-suzu-found-q2",
+      "label": "Tell her you'll never let go",
+      "keywords": [
+        "never",
+        "let",
+        "go",
+        "tell"
+      ],
+      "to": "sc-ch1-stair-deep",
+      "transitionText": "You tell her, and she nods against your shoulder.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    }
+  ],
+  "atmosphere": "relief, tears, a bell in the dark",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "completesObjectives": [
+    "ob-ch1-main-3"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sc-ch1-pell-lantern",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Lantern of the Deep",
+  "summary": "A mournstone lantern that never needs oil and never quite goes out.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-pell-lantern-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "That one's the Lantern of the Deep. Mournstone core, old miner's iron. It doesn't burn oil — it burns the stone, slow. Won't go out for a year.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-pell-lantern-cue-02",
+      "kind": "narration",
+      "text": "He unhooks it and puts it in your hands. It is cold, and it hums, very faintly, like a held note."
+    },
+    {
+      "id": "sc-ch1-pell-lantern-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "It also wakes things that sleep in the dark. So use it politely.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-pell-lantern-q1",
+      "label": "Take it",
+      "keywords": [
+        "take",
+        "lantern",
+        "buy",
+        "keep"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You pay him in brass and stories, and the lantern is yours.",
+      "setsFlags": [
+        "pell_lamp"
+      ]
+    },
+    {
+      "id": "sc-ch1-pell-lantern-q2",
+      "label": "Put it back",
+      "keywords": [
+        "back",
+        "put",
+        "no",
+        "leave"
+      ],
+      "to": "sc-ch1-market-pell",
+      "transitionText": "You hang it back on its hook and step away."
+    }
+  ],
+  "atmosphere": "cold white light, a hum in the iron",
+  "kind": "scene",
+  "characters": [
+    "chr-pell"
+  ]
+}

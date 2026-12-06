@@ -1,0 +1,80 @@
+{
+  "id": "sc-ch1-gallery-cael-bind",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Bound to the Rail",
+  "summary": "Cael is left tied to the old rail, alive and furious.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-cael-bind-cue-01",
+      "kind": "narration",
+      "text": "You tie him to the rail with Pell's rope, tight enough that he will not slip it, loose enough that he can breathe."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-bind-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "This is unlawful detention. I will be missed. The Court will send people who do not ask questions.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-cael-bind-cue-03",
+      "kind": "narration",
+      "text": "You step back. He stops struggling, straightens his coat as best he can, and looks at you with something that is not quite hatred."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-bind-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "You are making a mistake. But I will remember that you did not make a worse one.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-cael-bind-q1",
+      "label": "Leave him and go",
+      "keywords": [
+        "leave",
+        "him",
+        "go",
+        "away"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You take Suzu's hand and walk away.",
+      "setsFlags": [
+        "cael_alive",
+        "cael_tied"
+      ]
+    },
+    {
+      "id": "sc-ch1-gallery-cael-bind-q2",
+      "label": "Take his seal before you go",
+      "keywords": [
+        "seal",
+        "take",
+        "before",
+        "pocket"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You pull the brass seal from his coat while he is still cursing.",
+      "setsFlags": [
+        "cael_alive",
+        "cael_tied",
+        "has_cael_seal"
+      ]
+    }
+  ],
+  "atmosphere": "rope, silk, a cold promise",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-surveyor"
+  ],
+  "characters": [
+    "chr-cael",
+    "chr-suzu"
+  ]
+}

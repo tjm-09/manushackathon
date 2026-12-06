@@ -1,0 +1,85 @@
+{
+  "id": "sc-ch1-gallery-cael-meet",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Cael Vane, Pinned",
+  "summary": "An Illumine surveyor lies under a rockfall, still complaining.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-cael-meet-cue-01",
+      "kind": "narration",
+      "text": "The voice under the rockfall is trying very hard to sound calm."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "I say again: this is a Mining Court survey expedition, and I will be owed a full report of this negligence. Ah — you. You there. Are you one of the digging sort?",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-cue-03",
+      "kind": "narration",
+      "text": "A young man is pinned from the waist down under a slab, his coat torn, his hands scratched. His voice is polished even now, every word in its place."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "Cael Vane, Surveyor of the Second Terrace. I would be profoundly grateful if you would move this rock. There is a good fellow.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-cael-meet-q1",
+      "label": "Free him from the rockfall",
+      "keywords": [
+        "free",
+        "rock",
+        "move",
+        "lift"
+      ],
+      "to": "sc-ch1-gallery-cael-truth",
+      "transitionText": "You put your shoulder under the slab and heave."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-q2",
+      "label": "Ask what he's doing down here",
+      "keywords": [
+        "doing",
+        "here",
+        "why",
+        "ask"
+      ],
+      "to": "sc-ch1-gallery-cael-why",
+      "transitionText": "You crouch beside him and ask what an Illumine is doing this deep."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-meet-q3",
+      "label": "Leave him pinned",
+      "keywords": [
+        "leave",
+        "pinned",
+        "walk",
+        "away"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You take Suzu's hand and walk on. His voice follows you, getting smaller."
+    }
+  ],
+  "atmosphere": "polished speech, dust, a pinned man",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-surveyor"
+  ],
+  "completesObjectives": [
+    "ob-ch1-cael-1"
+  ],
+  "characters": [
+    "chr-cael"
+  ]
+}

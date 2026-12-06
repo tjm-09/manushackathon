@@ -1,0 +1,74 @@
+{
+  "id": "sc-ch1-collapse-cough",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Grey Cough",
+  "summary": "Suzu coughs in the dust, and Kuro remembers their father.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-cough-cue-01",
+      "kind": "narration",
+      "text": "The draft leads you into a low tunnel. Dust shifts under your knees with every movement, soft as ash."
+    },
+    {
+      "id": "sc-ch1-collapse-cough-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-collapse-cough-cue-03",
+      "kind": "narration",
+      "text": "Suzu coughs — once, twice, a dry sound that goes on too long."
+    },
+    {
+      "id": "sc-ch1-collapse-cough-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "It's just dust. Father coughed like that too, didn't he? At the end?",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-cough-cue-05",
+      "kind": "narration",
+      "text": "You remember the grey cough: the way it took his breath in pieces, the way he rang his bell softer each week so you wouldn't worry."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-cough-q1",
+      "label": "Give her your water",
+      "keywords": [
+        "water",
+        "give",
+        "drink",
+        "her"
+      ],
+      "to": "sc-ch1-collapse-tunnel",
+      "transitionText": "You press the waterskin into her hands and make her drink.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-collapse-cough-q2",
+      "label": "Tell her it's only dust",
+      "keywords": [
+        "dust",
+        "only",
+        "fine",
+        "lie"
+      ],
+      "to": "sc-ch1-collapse-tunnel",
+      "transitionText": "You tell her it's only dust, and she believes you because she wants to."
+    }
+  ],
+  "atmosphere": "dust, a child's cough, an old grief",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

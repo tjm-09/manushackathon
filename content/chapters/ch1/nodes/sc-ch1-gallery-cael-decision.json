@@ -1,0 +1,81 @@
+{
+  "id": "sc-ch1-gallery-cael-decision",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Cael's Fate",
+  "summary": "Kill the surveyor, or let him live.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-cael-decision-cue-01",
+      "kind": "narration",
+      "text": "Cael watches you decide. He does not run. Perhaps he knows running is pointless down here."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-decision-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-cael",
+      "text": "You are considering something unfortunate. I can see it in your posture. Let me offer a counter-argument: I am worth more alive.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-cael-decision-cue-03",
+      "kind": "narration",
+      "text": "Suzu is very quiet beside you. Her bell has stopped ringing."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-cael-decision-q1",
+      "label": "Kill him",
+      "keywords": [
+        "kill",
+        "end",
+        "him",
+        "blood"
+      ],
+      "to": "sc-ch1-gallery-cael-kill",
+      "transitionText": "You pick up a length of old rail. It is heavier than you expected."
+    },
+    {
+      "id": "sc-ch1-gallery-cael-decision-q2",
+      "label": "Let him live",
+      "keywords": [
+        "live",
+        "let",
+        "mercy",
+        "spare"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You step back and let him go.",
+      "setsFlags": [
+        "cael_alive"
+      ]
+    },
+    {
+      "id": "sc-ch1-gallery-cael-decision-q3",
+      "label": "Bind him to the rail",
+      "keywords": [
+        "bind",
+        "rail",
+        "tie",
+        "rope"
+      ],
+      "to": "sc-ch1-gallery-cael-bind",
+      "transitionText": "You take the rope from your shoulder and tie him to the old rail."
+    }
+  ],
+  "atmosphere": "cold iron, a choice with weight",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-surveyor"
+  ],
+  "completesObjectives": [
+    "ob-ch1-cael-3"
+  ],
+  "characters": [
+    "chr-cael",
+    "chr-suzu"
+  ]
+}

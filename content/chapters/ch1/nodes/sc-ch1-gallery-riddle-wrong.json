@@ -1,0 +1,61 @@
+{
+  "id": "sc-ch1-gallery-riddle-wrong",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Wrong Turning",
+  "summary": "The passage climbs, and the voices fall silent.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-riddle-wrong-cue-01",
+      "kind": "narration",
+      "text": "The passage climbs. The air grows warmer, thicker — this is not the way down. The three voices have gone quiet, embarrassed for you."
+    },
+    {
+      "id": "sc-ch1-gallery-riddle-wrong-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 180,
+      "distance": 4
+    },
+    {
+      "id": "sc-ch1-gallery-riddle-wrong-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. The air's going up. Down is the other way.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-riddle-wrong-q1",
+      "label": "Turn back and take the left way",
+      "keywords": [
+        "back",
+        "left",
+        "turn",
+        "again"
+      ],
+      "to": "sc-ch1-gallery-riddle",
+      "transitionText": "You turn around and walk back to the fork."
+    },
+    {
+      "id": "sc-ch1-gallery-riddle-wrong-q2",
+      "label": "Rest a moment in the warm air",
+      "keywords": [
+        "rest",
+        "moment",
+        "warm",
+        "sit"
+      ],
+      "to": "sc-ch1-gallery-riddle-wrong-rest",
+      "transitionText": "You sit down on the warm stone and catch your breath."
+    }
+  ],
+  "atmosphere": "uphill stone, silence, a wasted breath",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

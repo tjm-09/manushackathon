@@ -1,0 +1,43 @@
+{
+  "id": "sc-ch1-ending-good",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Ending: The Long Way Up",
+  "summary": "Good ending. Suzu is hauled out alive, and a shard reaches the Umber.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-ending-good-cue-01",
+      "kind": "narration",
+      "text": "You tie the rope under her arms and brace it around the pillar. She climbs — slow, shaking, coughing — and you climb behind her."
+    },
+    {
+      "id": "sc-ch1-ending-good-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "You said you wouldn't let go. You didn't. You didn't, Kuro.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-ending-good-cue-03",
+      "kind": "narration",
+      "text": "At the top, Pell is waiting with his cart and his wheezing laugh, and he does not ask questions when you put a shard of the Pale Heart in his hand."
+    },
+    {
+      "id": "sc-ch1-ending-good-cue-04",
+      "kind": "narration",
+      "text": "It takes a year for the shard to travel through the smugglers' routes to every mining family in the Undercroft. It takes another year before the first lamp is lit with Umber mournstone. But it happens."
+    }
+  ],
+  "choices": [],
+  "atmosphere": "rope, a small light, slow hope",
+  "kind": "scene",
+  "isEnding": true,
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sc-ch1-pell-rope",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "A Good Coil of Rope",
+  "summary": "Pell's rope is old but sound, and long enough to matter.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-pell-rope-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "That coil's older than you and twice as stubborn. Good hemp, tarred against the wet. It'll hold a man. It'll hold a girl, if she's brave.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-pell-rope-cue-02",
+      "kind": "narration",
+      "text": "He drops it into your arms. It smells of tar and old ships."
+    },
+    {
+      "id": "sc-ch1-pell-rope-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "You'll know when you need it. People always do, down here.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-pell-rope-q1",
+      "label": "Take it",
+      "keywords": [
+        "take",
+        "rope",
+        "buy",
+        "coil"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You sling the coil over your shoulder and pay the man.",
+      "setsFlags": [
+        "pell_rope"
+      ]
+    },
+    {
+      "id": "sc-ch1-pell-rope-q2",
+      "label": "Put it back",
+      "keywords": [
+        "back",
+        "put",
+        "no",
+        "leave"
+      ],
+      "to": "sc-ch1-market-pell",
+      "transitionText": "You set the coil back on the cart."
+    }
+  ],
+  "atmosphere": "hemp, tar, a smuggler's wink",
+  "kind": "scene",
+  "characters": [
+    "chr-pell"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "sc-ch1-gallery-mourner-meet",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Mourner",
+  "summary": "A blind, pale thing weeps in the dark — and turns toward the sound of your breath.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-gallery-mourner-meet-cue-01",
+      "kind": "narration",
+      "text": "The weeping is close now. Something shifts its weight in front of you, tall and slow, the air around it cold and wet."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-cue-03",
+      "kind": "narration",
+      "text": "It has no eyes. You feel that more than see it — two smooth places where eyes should be, turned toward the sound of your breathing."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-mourner",
+      "text": "[weeping] …so loud… you breathe so loud…",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. Don't move. Please don't move.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-gallery-mourner-meet-q1",
+      "label": "Sing the lantern song",
+      "keywords": [
+        "sing",
+        "song",
+        "lantern",
+        "hum"
+      ],
+      "to": "sc-ch1-gallery-mourner-song",
+      "transitionText": "You open your mouth, very quietly, and sing."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-q2",
+      "label": "Give it Suzu's bell",
+      "keywords": [
+        "bell",
+        "give",
+        "suzu",
+        "ring"
+      ],
+      "to": "sc-ch1-gallery-mourner-bell",
+      "transitionText": "You reach for the bell on Suzu's wrist."
+    },
+    {
+      "id": "sc-ch1-gallery-mourner-meet-q3",
+      "label": "Back away slowly",
+      "keywords": [
+        "back",
+        "away",
+        "slowly",
+        "retreat"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You take one careful step backward, then another."
+    }
+  ],
+  "atmosphere": "wet weeping, pale skin, a head turning",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-weeping-thing"
+  ],
+  "completesObjectives": [
+    "ob-ch1-mourner-1"
+  ],
+  "characters": [
+    "chr-mourner",
+    "chr-suzu"
+  ]
+}

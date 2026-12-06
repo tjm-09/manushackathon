@@ -1,0 +1,61 @@
+{
+  "id": "sc-ch1-vein-riddle-wrong",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Door Waits",
+  "summary": "The pale door waits for the right answer.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-vein-riddle-wrong-cue-01",
+      "kind": "narration",
+      "text": "The door waits. The light inside it pulses slowly, like something breathing in its sleep."
+    },
+    {
+      "id": "sc-ch1-vein-riddle-wrong-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-vein-riddle-wrong-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. It's not gold. It's never gold. It's the thing we carry and never put down.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-vein-riddle-wrong-q1",
+      "label": "Try the riddle again",
+      "keywords": [
+        "riddle",
+        "again",
+        "try",
+        "answer"
+      ],
+      "to": "sc-ch1-vein-riddle",
+      "transitionText": "You put your hand back on the pale stone."
+    },
+    {
+      "id": "sc-ch1-vein-riddle-wrong-q2",
+      "label": "Step back to the lift",
+      "keywords": [
+        "lift",
+        "back",
+        "works",
+        "return"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You step back into the iron cage."
+    }
+  ],
+  "atmosphere": "pale light, patience, a riddle",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

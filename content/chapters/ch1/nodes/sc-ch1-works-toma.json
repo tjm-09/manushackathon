@@ -1,0 +1,69 @@
+{
+  "id": "sc-ch1-works-toma",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Toma's Camp",
+  "summary": "Behind the boiler: a bedroll, a map of the lower shafts, and a packed bag.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-toma-cue-01",
+      "kind": "narration",
+      "text": "Behind the boiler, someone has made a camp: a bedroll, a stub of candle, a map of the lower shafts marked in charcoal."
+    },
+    {
+      "id": "sc-ch1-works-toma-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-works-toma-cue-03",
+      "kind": "narration",
+      "text": "And a bag, packed and ready, with a buyer's token from the High Terraces sewn into the lining."
+    },
+    {
+      "id": "sc-ch1-works-toma-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] Kuro. That's a Court token. Toma's been talking to the Illumine.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-toma-q1",
+      "label": "Search the bag",
+      "keywords": [
+        "search",
+        "bag",
+        "token",
+        "inside"
+      ],
+      "to": "sc-ch1-toma-plan",
+      "transitionText": "You open the bag and dig through it."
+    },
+    {
+      "id": "sc-ch1-works-toma-q2",
+      "label": "Put it back and say nothing",
+      "keywords": [
+        "back",
+        "put",
+        "nothing",
+        "quiet"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You close the bag and step away from the camp."
+    }
+  ],
+  "atmosphere": "a packed bag, stolen brass, a secret",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-borrowed-knife"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "sc-ch1-collapse-riddle-wrong",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Face Says No",
+  "summary": "The stone face waits for another answer.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-riddle-wrong-cue-01",
+      "kind": "narration",
+      "text": "The grinding fades. The face waits, lips slightly open, as if it has all the time in the mountain."
+    },
+    {
+      "id": "sc-ch1-collapse-riddle-wrong-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-riddle-wrong-cue-03",
+      "kind": "narration",
+      "text": "Behind you, Suzu's bell rings once — impatient, or afraid."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-riddle-wrong-q1",
+      "label": "Try the riddle again",
+      "keywords": [
+        "riddle",
+        "again",
+        "try",
+        "answer"
+      ],
+      "to": "sc-ch1-collapse-riddle",
+      "transitionText": "You put your palm back on the carved face."
+    },
+    {
+      "id": "sc-ch1-collapse-riddle-wrong-q2",
+      "label": "Give up and go back",
+      "keywords": [
+        "give",
+        "up",
+        "back",
+        "leave"
+      ],
+      "to": "sc-ch1-collapse",
+      "transitionText": "You leave the face to its patience."
+    }
+  ],
+  "atmosphere": "stone grinding, a patient door",
+  "kind": "scene"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sc-ch1-pell-map",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Old Survey Map",
+  "summary": "A cracked map of the Hollowdeep with one tunnel left blank.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-pell-map-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Survey map, old Mining Court issue. Every level, every air shaft. Except one.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-pell-map-cue-02",
+      "kind": "narration",
+      "text": "He taps a blank space at the bottom of the map, where the charcoal lines simply stop."
+    },
+    {
+      "id": "sc-ch1-pell-map-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "That's where the old miners stopped drawing and started praying. The Pale Heart. Or the bottom of the world. Depends who you ask.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-pell-map-q1",
+      "label": "Take it",
+      "keywords": [
+        "take",
+        "map",
+        "buy",
+        "survey"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You tuck the tube inside your coat, where it presses against your ribs like a secret.",
+      "setsFlags": [
+        "pell_map"
+      ]
+    },
+    {
+      "id": "sc-ch1-pell-map-q2",
+      "label": "Put it back",
+      "keywords": [
+        "back",
+        "put",
+        "no",
+        "leave"
+      ],
+      "to": "sc-ch1-market-pell",
+      "transitionText": "You slide the tube back into its rack."
+    }
+  ],
+  "atmosphere": "cracked leather, charcoal lines, a blank space",
+  "kind": "scene",
+  "characters": [
+    "chr-pell"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "sc-ch1-toma-family",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Toma's Sister",
+  "summary": "Toma had a sister once, and the mine took her.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-toma-family-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "Had a sister. Younger. She liked bells too, if you can believe it.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-toma-family-cue-02",
+      "kind": "narration",
+      "text": "His smile stays exactly where it is. That is how you know it is not real."
+    },
+    {
+      "id": "sc-ch1-toma-family-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "There was a collapse in the lower shafts. The Illumine sent a surveyor to count the dead, not to dig them out. I was seventeen. They said it wasn't economical.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-toma-family-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "So no. No family. Just me, and the ways the map doesn't show.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-toma-family-q1",
+      "label": "Trust him with the way down",
+      "keywords": [
+        "trust",
+        "guide",
+        "way",
+        "down"
+      ],
+      "to": "sc-ch1-toma-scout",
+      "transitionText": "You put a hand on his shoulder, and he lets it stay there.",
+      "setsFlags": [
+        "met_toma",
+        "toma_trusted"
+      ]
+    },
+    {
+      "id": "sc-ch1-toma-family-q2",
+      "label": "Say nothing and step back",
+      "keywords": [
+        "nothing",
+        "back",
+        "step",
+        "quiet"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "Some silences are kinder than words. You give him his.",
+      "setsFlags": [
+        "met_toma"
+      ]
+    }
+  ],
+  "atmosphere": "a smile that slips, a name not said",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-borrowed-knife"
+  ],
+  "characters": [
+    "chr-toma"
+  ]
+}

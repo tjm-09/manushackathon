@@ -1,0 +1,70 @@
+{
+  "id": "sc-ch1-market-suzu",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Suzu and the Lanterns",
+  "summary": "Suzu has never seen so much light, and asks who it belongs to.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-market-suzu-cue-01",
+      "kind": "narration",
+      "text": "Suzu sits on the crate with her face tipped up, turning slowly, as if the lanterns were stars she could reach."
+    },
+    {
+      "id": "sc-ch1-market-suzu-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Do the Illumine have this much light? All the time? Even when they sleep?",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-market-suzu-cue-03",
+      "kind": "narration",
+      "text": "You think of the towers above, burning mournstone all night so no Illumine ever has to see a shadow."
+    },
+    {
+      "id": "sc-ch1-market-suzu-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Then why do we live in the dark? We're the ones who dig it up.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-market-suzu-q1",
+      "label": "Tell her the light is stolen",
+      "keywords": [
+        "stolen",
+        "light",
+        "truth",
+        "theirs"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You tell her the truth: every lamp down here was stolen from the carts above.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-market-suzu-q2",
+      "label": "Let her enjoy it for a while",
+      "keywords": [
+        "enjoy",
+        "let",
+        "quiet",
+        "wonder"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You let her look. Some things are worth looking at before you explain them."
+    }
+  ],
+  "atmosphere": "lantern light, a child's wonder, a hard answer",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

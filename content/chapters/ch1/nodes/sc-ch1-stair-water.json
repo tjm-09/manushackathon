@@ -1,0 +1,81 @@
+{
+  "id": "sc-ch1-stair-water",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Drip Pattern",
+  "summary": "The safe stones are where the drips fall.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-water-cue-01",
+      "kind": "narration",
+      "text": "The pattern is simple once you stop trying to see it: three drips left, one right, pause, then the whole thing again."
+    },
+    {
+      "id": "sc-ch1-stair-water-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": -20,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-stair-water-cue-03",
+      "kind": "narration",
+      "text": "Where the drips fall, the stone is sound. Between them, the water has eaten the rock hollow."
+    },
+    {
+      "id": "sc-ch1-stair-water-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Like Father's knock-code. The mine talks in patterns.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-water-q1",
+      "label": "Step only where the drips fall",
+      "keywords": [
+        "drips",
+        "where",
+        "fall",
+        "only"
+      ],
+      "to": "sc-ch1-stair",
+      "transitionText": "You step from sound stone to sound stone and reach the far side.",
+      "setsFlags": [
+        "passed_drips"
+      ]
+    },
+    {
+      "id": "sc-ch1-stair-water-q2",
+      "label": "Step between the drips",
+      "keywords": [
+        "between",
+        "across",
+        "straight",
+        "wrong"
+      ],
+      "to": "sc-ch1-stair-water-wrong",
+      "transitionText": "You step between the drips — and the stone gives way under your boot."
+    },
+    {
+      "id": "sc-ch1-stair-water-q3",
+      "label": "Go back to the stair",
+      "keywords": [
+        "back",
+        "stair",
+        "return",
+        "up"
+      ],
+      "to": "sc-ch1-stair",
+      "transitionText": "You climb back to the top of the stair."
+    }
+  ],
+  "atmosphere": "counting drips, cold water, a path",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

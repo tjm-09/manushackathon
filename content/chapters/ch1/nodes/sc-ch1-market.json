@@ -1,0 +1,92 @@
+{
+  "id": "sc-ch1-market",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Lantern Market",
+  "summary": "Free-roam hub. Pell's camp in the old rail station, where smugglers trade in light.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-market-cue-01",
+      "kind": "narration",
+      "text": "The old rail station has been turned into a camp. Lanterns hang from the roof beams, each one a shard of mournstone in an iron cage, hissing softly."
+    },
+    {
+      "id": "sc-ch1-market-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-market-cue-03",
+      "kind": "narration",
+      "text": "People move between the rails: smugglers, deserters, a woman selling something in bottles. Nobody asks your name."
+    },
+    {
+      "id": "sc-ch1-market-cue-04",
+      "kind": "narration",
+      "text": "A wheezing laugh rolls out from behind a cart stacked with rope, lamps and old maps."
+    },
+    {
+      "id": "sc-ch1-market-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro, it's so bright. I didn't know the dark could be this bright.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-market-q1",
+      "label": "Browse Pell's wares",
+      "keywords": [
+        "pell",
+        "wares",
+        "browse",
+        "cart"
+      ],
+      "to": "sc-ch1-market-pell",
+      "transitionText": "You follow the laugh to the cart."
+    },
+    {
+      "id": "sc-ch1-market-q2",
+      "label": "Talk to the stranger by the rails",
+      "keywords": [
+        "stranger",
+        "rails",
+        "talk",
+        "boy"
+      ],
+      "to": "sc-ch1-toma-meet",
+      "transitionText": "You nod to the young man leaning against the rail."
+    },
+    {
+      "id": "sc-ch1-market-q3",
+      "label": "Rest by the lantern with Suzu",
+      "keywords": [
+        "rest",
+        "lantern",
+        "suzu",
+        "sit"
+      ],
+      "to": "sc-ch1-market-suzu",
+      "transitionText": "You find a crate away from the crowd and sit down with her."
+    },
+    {
+      "id": "sc-ch1-market-q4",
+      "label": "Head deeper toward the Gallery",
+      "keywords": [
+        "gallery",
+        "deeper",
+        "head",
+        "on"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You leave the lantern light behind and walk into the echo."
+    }
+  ],
+  "atmosphere": "lantern hiss, rail creaks, contraband",
+  "kind": "hub"
+}

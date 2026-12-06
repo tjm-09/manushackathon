@@ -1,0 +1,55 @@
+{
+  "id": "sc-ch1-stair-call-voice-listen",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Listening for the Bell",
+  "summary": "Under the laugh, the bell is still ringing.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-call-voice-listen-cue-01",
+      "kind": "narration",
+      "text": "Under the laugh, under the drip, under your own breathing, the bell is still there: one small, bright note, repeating."
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-listen-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": -30,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-listen-cue-03",
+      "kind": "narration",
+      "text": "You follow it with your ears until you know which way it lies."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-call-voice-listen-q1",
+      "label": "Follow the bell",
+      "keywords": [
+        "follow",
+        "bell",
+        "note",
+        "toward"
+      ],
+      "to": "sc-ch1-stair-bell",
+      "transitionText": "You walk toward the small bright sound."
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-listen-q2",
+      "label": "Cover your ears and back away",
+      "keywords": [
+        "cover",
+        "ears",
+        "back",
+        "away"
+      ],
+      "to": "sc-ch1-stair-call",
+      "transitionText": "You press your palms over your ears until the laugh is only a pressure."
+    }
+  ],
+  "atmosphere": "layers of sound, a true note",
+  "kind": "scene"
+}

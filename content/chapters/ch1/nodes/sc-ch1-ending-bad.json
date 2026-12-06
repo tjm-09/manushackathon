@@ -1,0 +1,55 @@
+{
+  "id": "sc-ch1-ending-bad",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Ending: The Borrowed Knife",
+  "summary": "Bad ending. Toma takes the stone; Suzu dies in the dark.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-ending-bad-cue-01",
+      "kind": "narration",
+      "text": "You wake in the dark. The cathedral is gone — a wall of broken crystal and stone where the vein used to be."
+    },
+    {
+      "id": "sc-ch1-ending-bad-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-ending-bad-cue-03",
+      "kind": "narration",
+      "text": "Suzu's bell is in your hand. You do not remember picking it up. Its clapper is bent, and it will not ring again."
+    },
+    {
+      "id": "sc-ch1-ending-bad-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[memory] …Kuro… don't let go…",
+      "azimuth": -10,
+      "distance": 8
+    },
+    {
+      "id": "sc-ch1-ending-bad-cue-05",
+      "kind": "narration",
+      "text": "Toma is gone. The stone is gone. Somewhere above, a ship leaves Cairn with a rich man's passage paid in full."
+    },
+    {
+      "id": "sc-ch1-ending-bad-cue-06",
+      "kind": "narration",
+      "text": "You live a long time after that. You never stop hearing the moment the dark got there first."
+    }
+  ],
+  "choices": [],
+  "atmosphere": "dust, an empty bell, a life spent looking back",
+  "kind": "scene",
+  "isEnding": true,
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

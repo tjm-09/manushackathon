@@ -1,0 +1,85 @@
+{
+  "id": "sc-ch1-vein",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Pale Heart",
+  "summary": "The mother-vein: a cathedral of black crystal and cold white light.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-vein-cue-01",
+      "kind": "narration",
+      "text": "The door opens onto a cathedral."
+    },
+    {
+      "id": "sc-ch1-vein-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 8
+    },
+    {
+      "id": "sc-ch1-vein-cue-03",
+      "kind": "narration",
+      "text": "Mournstone rises around you in pillars and arches, black and veined with pale light. The light does not flicker. It breathes, slow as a sleeping animal."
+    },
+    {
+      "id": "sc-ch1-vein-cue-04",
+      "kind": "narration",
+      "text": "Under everything, a hum — low, patient, felt in your teeth and the bones of your hands."
+    },
+    {
+      "id": "sc-ch1-vein-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. Kuro, it's beautiful. It's the most beautiful thing I've ever heard.",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-vein-cue-06",
+      "kind": "narration",
+      "text": "The ceiling above you creaks. Dust sifts down. The mountain is listening."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-vein-q1",
+      "label": "Let Toma take the first shard",
+      "keywords": [
+        "toma",
+        "shard",
+        "first",
+        "give"
+      ],
+      "to": "sc-ch1-vein-toma",
+      "transitionText": "You turn to Toma and hold out your hand for the knife.",
+      "requiresFlags": [
+        "toma_forgiven"
+      ]
+    },
+    {
+      "id": "sc-ch1-vein-q2",
+      "label": "Keep Suzu close and step forward",
+      "keywords": [
+        "suzu",
+        "close",
+        "forward",
+        "step"
+      ],
+      "to": "sc-ch1-vein-suzu",
+      "transitionText": "You pull Suzu against your side and walk toward the light."
+    }
+  ],
+  "atmosphere": "cold light, crystal, a hum in the bones",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "completesObjectives": [
+    "ob-ch1-main-4"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

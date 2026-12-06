@@ -1,0 +1,94 @@
+{
+  "id": "sc-ch1-stair",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Drowned Stair",
+  "summary": "Free-roam hub. A flooded stair where the drips keep a pattern.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-cue-01",
+      "kind": "narration",
+      "text": "The stair ends in water. Not deep — ankle-high at first — but the dark beyond it is black and wide."
+    },
+    {
+      "id": "sc-ch1-stair-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-stair-cue-03",
+      "kind": "narration",
+      "text": "Drips fall in a pattern: three to the left, one to the right, pause. The old miners' counting, telling you where the stone is sound."
+    },
+    {
+      "id": "sc-ch1-stair-cue-04",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": -40,
+      "distance": 4
+    },
+    {
+      "id": "sc-ch1-stair-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. The water's moving. It shouldn't move down here, should it?",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-q1",
+      "label": "Listen to the water",
+      "keywords": [
+        "water",
+        "listen",
+        "drips",
+        "pattern"
+      ],
+      "to": "sc-ch1-stair-water",
+      "transitionText": "You kneel and put your palm flat on the wet stone."
+    },
+    {
+      "id": "sc-ch1-stair-q2",
+      "label": "Search the old miner's alcove",
+      "keywords": [
+        "alcove",
+        "miner",
+        "old",
+        "search"
+      ],
+      "to": "sc-ch1-stair-drowned",
+      "transitionText": "You feel along the wall for the alcove the map marks."
+    },
+    {
+      "id": "sc-ch1-stair-q3",
+      "label": "Take Suzu's hand and cross",
+      "keywords": [
+        "suzu",
+        "hand",
+        "cross",
+        "together"
+      ],
+      "to": "sc-ch1-stair-slip",
+      "transitionText": "You take her hand and step into the water."
+    },
+    {
+      "id": "sc-ch1-stair-q4",
+      "label": "Back up to the Gallery",
+      "keywords": [
+        "gallery",
+        "back",
+        "return",
+        "up"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You turn and climb back toward the echo."
+    }
+  ],
+  "atmosphere": "dripping water, lapping pool, wet stone",
+  "kind": "hub"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sc-ch1-toma-scout",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Toma Scouts Ahead",
+  "summary": "Toma slips into the dark and comes back with news of the Gallery.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-toma-scout-cue-01",
+      "kind": "narration",
+      "text": "Toma melts into the tunnel ahead. For a while there is only his footsteps, then not even that."
+    },
+    {
+      "id": "sc-ch1-toma-scout-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 4
+    },
+    {
+      "id": "sc-ch1-toma-scout-cue-03",
+      "kind": "narration",
+      "text": "He comes back grinning, breathing hard, a lantern swinging from his fist."
+    },
+    {
+      "id": "sc-ch1-toma-scout-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "Gallery's ahead. Big chamber, everything echoes. And there's something in it — something big that cries. I didn't stay to say hello.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-toma-scout-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "There's a rockfall on the far side too. Someone's under it. Rich coat. You can hear him complaining from here.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-toma-scout-q1",
+      "label": "Head for the Gallery together",
+      "keywords": [
+        "gallery",
+        "together",
+        "head",
+        "go"
+      ],
+      "to": "sc-ch1-gallery",
+      "transitionText": "You follow him toward the echo."
+    },
+    {
+      "id": "sc-ch1-toma-scout-q2",
+      "label": "Ask what he wants in return",
+      "keywords": [
+        "want",
+        "return",
+        "price",
+        "ask"
+      ],
+      "to": "sc-ch1-toma-scout-want",
+      "transitionText": "You stop and ask him what his help costs."
+    }
+  ],
+  "atmosphere": "quick feet, a lantern, a shared plan",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-borrowed-knife"
+  ],
+  "characters": [
+    "chr-toma"
+  ]
+}

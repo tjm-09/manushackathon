@@ -1,0 +1,87 @@
+{
+  "id": "sc-ch1-works",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Old Works",
+  "summary": "Free-roam hub. Abandoned machinery and a furnace that still breathes.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-cue-01",
+      "kind": "narration",
+      "text": "The Old Works is a cathedral of rust. Cables hang from the ceiling like vines. Somewhere deep in the machinery, a furnace breathes — slow, orange, patient."
+    },
+    {
+      "id": "sc-ch1-works-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 4
+    },
+    {
+      "id": "sc-ch1-works-cue-03",
+      "kind": "narration",
+      "text": "An iron lift cage stands at the shaft mouth, its gate half open. Above it, a painted sign you can feel but not read."
+    },
+    {
+      "id": "sc-ch1-works-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. Someone's been sleeping here. There's a bedroll. And it smells like Toma.",
+      "azimuth": -10,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-q1",
+      "label": "Search the machinery",
+      "keywords": [
+        "machinery",
+        "search",
+        "iron",
+        "works"
+      ],
+      "to": "sc-ch1-works-machine",
+      "transitionText": "You climb into the old machinery and feel your way along the pipes."
+    },
+    {
+      "id": "sc-ch1-works-q2",
+      "label": "Find Toma's camp",
+      "keywords": [
+        "toma",
+        "camp",
+        "find",
+        "bedroll"
+      ],
+      "to": "sc-ch1-works-toma",
+      "transitionText": "You follow the smell of Toma's bedroll behind the boiler."
+    },
+    {
+      "id": "sc-ch1-works-q3",
+      "label": "Study the lift mechanism",
+      "keywords": [
+        "lift",
+        "mechanism",
+        "study",
+        "cage"
+      ],
+      "to": "sc-ch1-works-riddle",
+      "transitionText": "You run your hands over the furnace door beside the lift."
+    },
+    {
+      "id": "sc-ch1-works-q4",
+      "label": "Check on Suzu",
+      "keywords": [
+        "suzu",
+        "check",
+        "cough",
+        "her"
+      ],
+      "to": "sc-ch1-works-cough",
+      "transitionText": "You crouch beside her and listen to her breathing."
+    }
+  ],
+  "atmosphere": "iron, furnace breath, old cables",
+  "kind": "hub"
+}

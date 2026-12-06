@@ -1,0 +1,85 @@
+{
+  "id": "sc-ch1-collapse-suzu",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Sitting with Suzu",
+  "summary": "Suzu asks if they are going to die, and makes Kuro promise something.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-suzu-cue-01",
+      "kind": "narration",
+      "text": "Suzu sits close enough that her shoulder knocks yours with every breath. The bell on her wrist ticks against the rock."
+    },
+    {
+      "id": "sc-ch1-collapse-suzu-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. Are we going to die down here?",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-collapse-suzu-cue-03",
+      "kind": "narration",
+      "text": "She asks it the way children ask about the weather — plainly, and already knowing the answer might be bad."
+    },
+    {
+      "id": "sc-ch1-collapse-suzu-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Promise me something. If I get stuck, you don't leave me. Even if I'm slow. Even if I'm scared.",
+      "azimuth": 0,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-suzu-q1",
+      "label": "Tell her the truth: you don't know the way out",
+      "keywords": [
+        "truth",
+        "tell",
+        "scared",
+        "honest"
+      ],
+      "to": "sc-ch1-collapse-song",
+      "transitionText": "You tell her the truth, and she nods like she already knew.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-collapse-suzu-q2",
+      "label": "Make her laugh",
+      "keywords": [
+        "laugh",
+        "joke",
+        "funny",
+        "smile"
+      ],
+      "to": "sc-ch1-collapse-song",
+      "transitionText": "You pull a face in the dark until she snorts and covers her mouth.",
+      "setsFlags": [
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-collapse-suzu-q3",
+      "label": "Go back to the others",
+      "keywords": [
+        "back",
+        "others",
+        "return",
+        "go"
+      ],
+      "to": "sc-ch1-collapse",
+      "transitionText": "You stand up and offer her your hand."
+    }
+  ],
+  "atmosphere": "a small bell, a scared voice, held hands",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

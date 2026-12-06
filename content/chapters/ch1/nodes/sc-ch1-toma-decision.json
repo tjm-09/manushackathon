@@ -1,0 +1,94 @@
+{
+  "id": "sc-ch1-toma-decision",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Toma's Choice",
+  "summary": "Toma comes back to his camp and finds you waiting.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-toma-decision-cue-01",
+      "kind": "narration",
+      "text": "Toma comes back whistling. The whistle stops when he sees you by his bag."
+    },
+    {
+      "id": "sc-ch1-toma-decision-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "Ah. So. You went through my things.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-toma-decision-cue-03",
+      "kind": "narration",
+      "text": "He does not reach for the knife. He looks tired, and for the first time, honest."
+    },
+    {
+      "id": "sc-ch1-toma-decision-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-toma",
+      "text": "I was going to take a shard and go. Enough to buy passage. Enough to never dig again. You'd do the same, in my place. Don't pretend you wouldn't.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-toma-decision-q1",
+      "label": "Forgive him and keep him close",
+      "keywords": [
+        "forgive",
+        "keep",
+        "close",
+        "stay"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You tell him he can stay — but he carries nothing but his own weight from now on.",
+      "setsFlags": [
+        "toma_forgiven"
+      ]
+    },
+    {
+      "id": "sc-ch1-toma-decision-q2",
+      "label": "Take his token and send him away",
+      "keywords": [
+        "token",
+        "send",
+        "away",
+        "leave"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You take the token and point him back toward the market.",
+      "setsFlags": [
+        "toma_cast_out"
+      ]
+    },
+    {
+      "id": "sc-ch1-toma-decision-q3",
+      "label": "Give him a shard and let him go",
+      "keywords": [
+        "shard",
+        "give",
+        "let",
+        "go"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You put a shard in his hand. He stares at it like it might bite.",
+      "setsFlags": [
+        "toma_cast_out"
+      ]
+    }
+  ],
+  "atmosphere": "a smile that fails, a knife, a decision",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-borrowed-knife"
+  ],
+  "completesObjectives": [
+    "ob-ch1-toma-3"
+  ],
+  "characters": [
+    "chr-toma"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "sc-ch1-collapse-tunnel-listen",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Voices in the Dark",
+  "summary": "The smugglers ahead talk about the Pale Heart.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-cue-01",
+      "kind": "narration",
+      "text": "Two voices drift down the tunnel, loose with drink."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-cue-02",
+      "kind": "narration",
+      "text": "\"Pell's got a new lamp. Real mournstone. He says it came from the Pale Heart itself.\""
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-cue-03",
+      "kind": "narration",
+      "text": "\"There's no such thing as the Pale Heart. It's a story the old miners told to keep us digging.\""
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-cue-04",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 6
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-cue-05",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[whispers] The Pale Heart. Father used to say that word when he thought we were asleep.",
+      "azimuth": -10,
+      "distance": 1
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-q1",
+      "label": "Walk into the market",
+      "keywords": [
+        "market",
+        "walk",
+        "light",
+        "go"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You step out of the tunnel and into the lantern light."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-listen-q2",
+      "label": "Ask Suzu what she remembers",
+      "keywords": [
+        "suzu",
+        "remember",
+        "father",
+        "ask"
+      ],
+      "to": "sc-ch1-collapse-tunnel-listen-suzu",
+      "transitionText": "You crouch beside her and ask, very quietly."
+    }
+  ],
+  "atmosphere": "lantern hiss, whispered trade",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

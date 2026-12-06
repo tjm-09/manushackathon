@@ -1,0 +1,62 @@
+{
+  "id": "sc-ch1-pell-talk-mourner-look",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "What the Mourner Looks Like",
+  "summary": "Pell describes the blind, pale thing that was once a miner.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-pell-talk-mourner-look-cue-01",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Tall. Too tall. Skin like the inside of a mushroom. No eyes — just smooth where they should be. It cries all the time, a wet sound, like a pipe leaking.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-pell-talk-mourner-look-cue-02",
+      "kind": "narration",
+      "text": "He shrugs, but his voice has gone quiet."
+    },
+    {
+      "id": "sc-ch1-pell-talk-mourner-look-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "It doesn't hate us, boy. That's the worst part. It just remembers being one of us, and it can't stop.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-pell-talk-mourner-look-q1",
+      "label": "Thank him and go",
+      "keywords": [
+        "thank",
+        "go",
+        "back",
+        "leave"
+      ],
+      "to": "sc-ch1-market-pell",
+      "transitionText": "You leave him to his cart and his memories."
+    },
+    {
+      "id": "sc-ch1-pell-talk-mourner-look-q2",
+      "label": "Ask what the creature wants",
+      "keywords": [
+        "creature",
+        "want",
+        "ask",
+        "mourner"
+      ],
+      "to": "sc-ch1-pell-talk-mourner",
+      "transitionText": "Pell shrugs. 'Company, I think. Same as the rest of us.'"
+    }
+  ],
+  "atmosphere": "pale skin, blind eyes, old pity",
+  "kind": "scene",
+  "characters": [
+    "chr-pell"
+  ]
+}

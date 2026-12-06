@@ -1,0 +1,50 @@
+{
+  "id": "sc-ch1-ending-save-sister",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Ending: The Bell and the Dark",
+  "summary": "Ultimatum ending. Suzu lives; the mine is exposed and inequality deepens.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-ending-save-sister-cue-01",
+      "kind": "narration",
+      "text": "The slab moves. You lift it far enough for her to crawl, and then you both fall back into the dust, breathing."
+    },
+    {
+      "id": "sc-ch1-ending-save-sister-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "[crying] You lifted it. You lifted the whole mountain.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-ending-save-sister-cue-03",
+      "kind": "narration",
+      "text": "Above you, the blast has cracked the ceiling open. Through the crack, pale light spills up into the night — visible from the High Terraces, visible from the towers."
+    },
+    {
+      "id": "sc-ch1-ending-save-sister-cue-04",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 9
+    },
+    {
+      "id": "sc-ch1-ending-save-sister-cue-05",
+      "kind": "narration",
+      "text": "By dawn, the Illumine know. The mine is seized, the lower shafts sealed with iron, the vein worked day and night by Umber hands under Illumine guns. Nothing changes for your people. Everything changes for you: Suzu is alive, and she is holding your hand."
+    }
+  ],
+  "choices": [],
+  "atmosphere": "relief, light, a world unchanged",
+  "kind": "scene",
+  "isEnding": true,
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}

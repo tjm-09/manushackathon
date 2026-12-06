@@ -1,0 +1,65 @@
+{
+  "id": "cs-ch1-opening",
+  "type": "cutscene",
+  "chapterId": "ch1",
+  "title": "The Descent",
+  "summary": "Kuro leads Suzu down a stolen shaft and the mountain seals itself behind them.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "cs-ch1-opening-cue-01",
+      "kind": "narration",
+      "text": "Night. A ventilation grate slides open above the Hollowdeep, and Kuro lowers Suzu into the dark on a rope of knotted coats."
+    },
+    {
+      "id": "cs-ch1-opening-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 4
+    },
+    {
+      "id": "cs-ch1-opening-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "I'm okay! It's only dark. It's only dark, Kuro.",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "cs-ch1-opening-cue-04",
+      "kind": "narration",
+      "text": "Her bell rings once as her boots touch stone. Kuro drops down beside her and catches the bell against her wrist before it can ring again."
+    },
+    {
+      "id": "cs-ch1-opening-cue-05",
+      "kind": "narration",
+      "text": "Then the mountain speaks. A crack like a gunshot; a breath of dust; the shaft above them folds shut."
+    },
+    {
+      "id": "cs-ch1-opening-cue-06",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "cs-ch1-opening-cue-07",
+      "kind": "narration",
+      "text": "When the dust clears, the way back is a wall of broken rock. Suzu's bell rings once, small and brave. Kuro looks at the dark ahead. 'The mine always has another way out,' he says. 'We go down.'"
+    }
+  ],
+  "choices": [
+    {
+      "id": "cs-ch1-opening-then",
+      "label": "Continue",
+      "to": "sc-ch1-collapse",
+      "transitionText": "The sound settles, and the world comes back in around you."
+    }
+  ],
+  "notes": "A staged opening: the stolen descent, the bell, the mountain sealing itself, and Kuro's decision to go down.",
+  "atmosphere": "stolen light, soot, a door that no longer exists",
+  "characters": [
+    "chr-suzu"
+  ]
+}

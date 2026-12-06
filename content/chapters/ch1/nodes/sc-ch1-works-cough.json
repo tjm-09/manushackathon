@@ -1,0 +1,73 @@
+{
+  "id": "sc-ch1-works-cough",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Suzu's Cough",
+  "summary": "The grey cough is in her now, and the dust is getting worse.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-works-cough-cue-01",
+      "kind": "narration",
+      "text": "Suzu is sitting on a crate with her hands pressed to her chest. The cough comes in bursts now, dry and deep, the way your father's did."
+    },
+    {
+      "id": "sc-ch1-works-cough-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-works-cough-cue-03",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "It's just the dust. It's just the dust, Kuro. Don't look at me like that.",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-works-cough-cue-04",
+      "kind": "narration",
+      "text": "She smiles, and there is dust on her teeth."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-works-cough-q1",
+      "label": "Give her the last of the water",
+      "keywords": [
+        "water",
+        "last",
+        "give",
+        "drink"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You give her the waterskin and watch her drink.",
+      "setsFlags": [
+        "suzu_trusts_you",
+        "suzu_cough_worse"
+      ]
+    },
+    {
+      "id": "sc-ch1-works-cough-q2",
+      "label": "Tell her you'll get her out",
+      "keywords": [
+        "out",
+        "get",
+        "promise",
+        "tell"
+      ],
+      "to": "sc-ch1-works",
+      "transitionText": "You promise her, and she coughs into your shoulder.",
+      "setsFlags": [
+        "suzu_cough_worse"
+      ]
+    }
+  ],
+  "atmosphere": "a child's cough, dust, a clock ticking",
+  "kind": "scene",
+  "characters": [
+    "chr-suzu"
+  ]
+}

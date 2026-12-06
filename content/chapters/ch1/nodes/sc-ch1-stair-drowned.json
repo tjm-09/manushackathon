@@ -1,0 +1,64 @@
+{
+  "id": "sc-ch1-stair-drowned",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Drowned Miner's Alcove",
+  "summary": "A dead miner sits in his alcove, still holding his lamp.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-drowned-cue-01",
+      "kind": "narration",
+      "text": "The alcove is small and dry, and someone is sitting in it."
+    },
+    {
+      "id": "sc-ch1-stair-drowned-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-stair-drowned-cue-03",
+      "kind": "narration",
+      "text": "A miner, long dead, propped against the wall with his lamp in his lap. His boots are gone. His coat has been picked clean by time."
+    },
+    {
+      "id": "sc-ch1-stair-drowned-cue-04",
+      "kind": "narration",
+      "text": "His lamp is still full of mournstone — a shard the size of your thumb, pale and cold. His other hand is closed around a pay token, worn smooth."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-drowned-q1",
+      "label": "Take the shard and leave the token",
+      "keywords": [
+        "shard",
+        "take",
+        "lamp",
+        "stone"
+      ],
+      "to": "sc-ch1-stair",
+      "transitionText": "You take the shard and set his lamp back in his hands.",
+      "setsFlags": [
+        "found_brass",
+        "has_shard"
+      ]
+    },
+    {
+      "id": "sc-ch1-stair-drowned-q2",
+      "label": "Leave him everything",
+      "keywords": [
+        "leave",
+        "everything",
+        "him",
+        "respect"
+      ],
+      "to": "sc-ch1-stair",
+      "transitionText": "You step back and leave him to his rest."
+    }
+  ],
+  "atmosphere": "a dead man's lamp, old brass, respect",
+  "kind": "scene"
+}

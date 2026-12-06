@@ -1,0 +1,67 @@
+{
+  "id": "sc-ch1-stair-call-voice",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Voice That Isn't Suzu",
+  "summary": "The voice leads Kuro to a dead end — and laughs.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-stair-call-voice-cue-01",
+      "kind": "narration",
+      "text": "The voice leads you into a dead end. The wall is close and wet. The voice stops."
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 0
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-cue-03",
+      "kind": "narration",
+      "text": "Then something laughs — deep, wet, and not Suzu. Not even close."
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-cue-04",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 180,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-cue-05",
+      "kind": "narration",
+      "text": "The bell rings again, from the other direction. It has been ringing the whole time, patient as a heartbeat."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-stair-call-voice-q1",
+      "label": "Run toward the bell",
+      "keywords": [
+        "run",
+        "bell",
+        "toward",
+        "sound"
+      ],
+      "to": "sc-ch1-stair-bell",
+      "transitionText": "You turn and run, the laugh fading behind you."
+    },
+    {
+      "id": "sc-ch1-stair-call-voice-q2",
+      "label": "Stand still and listen",
+      "keywords": [
+        "still",
+        "listen",
+        "quiet",
+        "stand"
+      ],
+      "to": "sc-ch1-stair-call-voice-listen",
+      "transitionText": "You press your back to the wall and listen."
+    }
+  ],
+  "atmosphere": "a wrong voice, wet stone, a cold laugh",
+  "kind": "scene"
+}

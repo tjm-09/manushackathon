@@ -1,0 +1,91 @@
+{
+  "id": "sc-ch1-market-pell",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "Pell's Cart",
+  "summary": "A rasping smuggler with a wheezing laugh and everything a person might need.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-market-pell-cue-01",
+      "kind": "narration",
+      "text": "Pell is a thin man with a scar that pulls his smile sideways. When he laughs, his chest whistles like a kettle."
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Well now. A boy with a rebel face and a girl with a bell. You two look like the mountain chewed you up and spat you out.",
+      "azimuth": 0,
+      "distance": 2
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-03",
+      "kind": "narration",
+      "text": "He pats the cart. Rope, lamps, maps, a jar of something that moves."
+    },
+    {
+      "id": "sc-ch1-market-pell-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-pell",
+      "text": "Everything down here is for sale. Brass or a good story. I'm not fussy which.",
+      "azimuth": 0,
+      "distance": 2
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-market-pell-q1",
+      "label": "Ask about the Lantern of the Deep",
+      "keywords": [
+        "lantern",
+        "deep",
+        "lamp",
+        "glass"
+      ],
+      "to": "sc-ch1-pell-lantern",
+      "transitionText": "You point at the iron lantern hanging from the cart's hook."
+    },
+    {
+      "id": "sc-ch1-market-pell-q2",
+      "label": "Ask about the rope",
+      "keywords": [
+        "rope",
+        "climb",
+        "coil",
+        "knot"
+      ],
+      "to": "sc-ch1-pell-rope",
+      "transitionText": "You run your hand over the coil of rope."
+    },
+    {
+      "id": "sc-ch1-market-pell-q3",
+      "label": "Ask about the old survey map",
+      "keywords": [
+        "map",
+        "survey",
+        "old",
+        "paper"
+      ],
+      "to": "sc-ch1-pell-map",
+      "transitionText": "You tap the cracked leather tube beside the lamps."
+    },
+    {
+      "id": "sc-ch1-market-pell-q4",
+      "label": "Ask about the Pale Heart",
+      "keywords": [
+        "heart",
+        "pale",
+        "legend",
+        "rumor"
+      ],
+      "to": "sc-ch1-pell-talk",
+      "transitionText": "You lean in and ask the question the tunnel voices were arguing about."
+    }
+  ],
+  "atmosphere": "brass, rope, lamp oil and lies",
+  "kind": "scene",
+  "characters": [
+    "chr-pell"
+  ]
+}

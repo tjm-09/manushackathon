@@ -1,0 +1,74 @@
+{
+  "id": "sc-ch1-collapse-tunnel",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Old Haulage Tunnel",
+  "summary": "A narrow tunnel of old rails leads toward a light that should not be down here.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-01",
+      "kind": "narration",
+      "text": "The door opens onto a haulage tunnel. Old rails run under your palms, slick with rust and water."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-02",
+      "kind": "sfx",
+      "sfxPrompt": "",
+      "azimuth": 0,
+      "distance": 3
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-03",
+      "kind": "narration",
+      "text": "Far ahead, a glow that should not exist down here: lantern light, orange and steady, where no Illumine lamp would burn."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-04",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. Someone's down here. Real people. I can hear a laugh.",
+      "azimuth": 0,
+      "distance": 8
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-cue-05",
+      "kind": "narration",
+      "text": "The tunnel widens ahead, and with it the sound of voices, rail creaks and a wheezing laugh."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-collapse-tunnel-q1",
+      "label": "Step into the Lantern Market",
+      "keywords": [
+        "market",
+        "lantern",
+        "step",
+        "light"
+      ],
+      "to": "sc-ch1-market",
+      "transitionText": "You take Suzu's hand and walk toward the light."
+    },
+    {
+      "id": "sc-ch1-collapse-tunnel-q2",
+      "label": "Wait and listen",
+      "keywords": [
+        "wait",
+        "listen",
+        "still",
+        "quiet"
+      ],
+      "to": "sc-ch1-collapse-tunnel-listen",
+      "transitionText": "You crouch in the dark and listen to the people ahead."
+    }
+  ],
+  "atmosphere": "old rails, a distant lantern glow",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "completesObjectives": [
+    "ob-ch1-main-1"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "sc-ch1-final-choice",
+  "type": "scene",
+  "chapterId": "ch1",
+  "title": "The Weight of the World",
+  "summary": "Save Suzu, or secure the mournstone for the Umber.",
+  "status": "scripted",
+  "cues": [
+    {
+      "id": "sc-ch1-final-choice-cue-01",
+      "kind": "narration",
+      "text": "The slab pins her legs. She is awake. She is very quiet."
+    },
+    {
+      "id": "sc-ch1-final-choice-cue-02",
+      "kind": "dialogue",
+      "characterId": "chr-suzu",
+      "text": "Kuro. It's okay. It's okay. Whatever you do. I mean it.",
+      "azimuth": -10,
+      "distance": 1
+    },
+    {
+      "id": "sc-ch1-final-choice-cue-03",
+      "kind": "narration",
+      "text": "The vein pulses above her, pale and patient. Enough mournstone to buy the Umber out of the dark forever. Enough to change everything."
+    },
+    {
+      "id": "sc-ch1-final-choice-cue-04",
+      "kind": "narration",
+      "text": "The ceiling groans again. You have moments, not minutes."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sc-ch1-final-choice-q1",
+      "label": "Pull Suzu free",
+      "keywords": [
+        "pull",
+        "free",
+        "suzu",
+        "save"
+      ],
+      "to": "sc-ch1-ending-save-sister",
+      "transitionText": "You get your hands under the slab and lift with everything you have."
+    },
+    {
+      "id": "sc-ch1-final-choice-q2",
+      "label": "Seal the vein and take the stone",
+      "keywords": [
+        "seal",
+        "stone",
+        "take",
+        "vein"
+      ],
+      "to": "sc-ch1-ending-sacrifice",
+      "transitionText": "You turn your back on her hand and strike the pillar."
+    },
+    {
+      "id": "sc-ch1-final-choice-q3",
+      "label": "Send Suzu up on Pell's rope and take one shard",
+      "keywords": [
+        "rope",
+        "send",
+        "up",
+        "shard"
+      ],
+      "to": "sc-ch1-ending-good",
+      "transitionText": "You pull the rope from your shoulder and tie it under her arms.",
+      "requiresFlags": [
+        "pell_rope",
+        "suzu_trusts_you"
+      ]
+    },
+    {
+      "id": "sc-ch1-final-choice-q4",
+      "label": "Call the Mourner",
+      "keywords": [
+        "mourner",
+        "call",
+        "weeping",
+        "bell"
+      ],
+      "to": "sc-ch1-ending-secret",
+      "transitionText": "You ring Suzu's bell into the dark and call the Mourner by what it was.",
+      "requiresFlags": [
+        "mourner_ally",
+        "pell_lamp",
+        "cael_alive",
+        "suzu_trusts_you"
+      ]
+    }
+  ],
+  "atmosphere": "a held breath, a cracking roof, jade light",
+  "kind": "scene",
+  "missionIds": [
+    "ms-ch1-pale-heart"
+  ],
+  "completesObjectives": [
+    "ob-ch1-main-5"
+  ],
+  "characters": [
+    "chr-suzu"
+  ]
+}
