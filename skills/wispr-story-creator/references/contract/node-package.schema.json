@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "node-package.schema.json",
+  "title": "Node package - one Scene or Cutscene and everything needed to play it",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "chapterId",
+    "title",
+    "summary",
+    "status",
+    "cues",
+    "choices"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(sc|cs)-[a-z0-9-]+$"
+    },
+    "type": {
+      "enum": [
+        "scene",
+        "cutscene"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "hub",
+        "scene"
+      ],
+      "description": "Scenes only. hub = free roam place"
+    },
+    "chapterId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string",
+      "description": "One or two sentences for the graph view and tester"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "scripted",
+        "sound-designed",
+        "rendered",
+        "published"
+      ]
+    },
+    "isEnding": {
+      "type": "boolean"
+    },
+    "missionIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completesObjectives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unlocksFacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Fact ids that become available after this node"
+    },
+    "ambience": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "description": "Mirelo text-to-SFX prompt for a loopable bed"
+        },
+        "assetId": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "cues": {
+      "type": "array",
+      "description": "Played in order over the ambience",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "narration",
+              "dialogue",
+              "sfx"
+            ]
+          },
+          "characterId": {
+            "type": "string",
+            "description": "dialogue only"
+          },
+          "text": {
+            "type": "string",
+            "description": "narration/dialogue. ElevenLabs audio tags allowed e.g. [whispers]"
+          },
+          "sfxPrompt": {
+            "type": "string",
+            "description": "sfx only - written by the Mirelo sound designer"
+          },
+          "durationHintMs": {
+            "type": "integer"
+          },
+          "overlapPrevious": {
+            "type": "boolean",
+            "description": "start with the previous cue instead of after it"
+          },
+          "azimuth": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180,
+            "description": "0 = ahead, -90 = left, 90 = right, 180 = behind"
+          },
+          "distance": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "assetId": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "choices": {
+      "type": "array",
+      "description": "Scenes: CHOICE edges. Cutscenes: exactly one item, becomes THEN",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "to"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string",
+            "description": "Spoken to the player e.g. 'Follow the stranger into the alley'"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "4-5 spoken words that match this choice by voice. No keyword may be shared with another choice in the same scene"
+          },
+          "to": {
+            "type": "string"
+          },
+          "requiresFlags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "setsFlags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "transitionText": {
+            "type": "string",
+            "description": "Short line spoken after the choice is made, e.g. 'You nod to Kenji and slip away into the alley.' (V1 convention)"
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "atmosphere": {
+      "type": "string",
+      "description": "Mood in a few words, e.g. 'tense, rain-soaked, watched'. Guides voice delivery and ambience (V1 convention)"
+    }
+  }
+}
